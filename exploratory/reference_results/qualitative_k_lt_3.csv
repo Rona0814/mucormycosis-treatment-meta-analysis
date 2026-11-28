@@ -1,0 +1,15 @@
+"Rec_ID","Code","Label","Measure","Exposure","Reference","Effect_type","yi","se","Timepoint","QC_flags","Page","ES"
+"R070","ADJ_HBOT","Hyperbaric oxygen","binary","Hyperbaric oxygen therapy","No hyperbaric oxygen","2x2_only",-0.5521,0.6386,"90-day","","10",0.5757
+"S0555","ADJ_HBOT","Hyperbaric oxygen","binary","Hyperbaric oxygen","No hyperbaric oxygen","2x2_only",-2.113,1.069,"6 weeks","","23",0.1209
+"S0555","ADJ_IRONCHEL","Iron chelation","binary","Iron chelators","No iron chelators","2x2_only",-0.7823,1.172,"6 weeks","","23",0.4574
+"R174","AF_HIGHDOSE","High- vs standard-dose AmB","per_unit","higher amphotericin dose (""Amphotericin use"", continuous dose)",NA,"aOR",-0.1924,0.306,"in-hospital","QC_ci_asymmetric;QC_low_confidence","8",0.825
+"S1314","AF_HIGHDOSE","High- vs standard-dose AmB","per_unit","Treated with >5 mg/kg of liposomal amphotericin B","5 mg/kg liposomal amphotericin B","aHR",-0.1508,0.5762,"4 weeks","","6",0.86
+"R002","HOST_GLYC","Glycaemic/DKA correction","binary","Glycaemic control (not poor)","Poor glycaemic control","aHR",-0.8329,0.3705,"up to 12 months post-discharge (1-year)","QC_flipped","5",0.4348
+"R158","HOST_GLYC","Glycaemic/DKA correction","binary","diabetes control HbA1c ≤ 7.0%","HbA1c > 7.0%","aOR",-1.386,1.081,"6-month","","8",0.25
+"S1446","HOST_IMMUNO","Immunosuppression tapering","binary","Tapering immunosuppressive regimen","Immunosuppressive regimen not tapered","HR",-0.2485,0.412,"3 months from diagnosis","","7",0.78
+"R070","S05","Neutropenia","MD","Neutropenia days at fungal symptom onset","survivors vs non-survivors","continuous_only",4.333,1.069,"90-day","QC_median_to_mean_Wan","6",76.2
+"R074","S08","Acute kidney injury","per_unit","Serum creatinine (continuous)",NA,"aOR",0.6575,0.2945,NA,"","6",1.93
+"S0176","S08","Acute kidney injury","per_unit","Maximum creatinine level",NA,"aOR",0.1054,0.2627,"30 days after hospital discharge","QC_flipped","15",1.111
+"R153","S12","Serum albumin","per_unit","serum albumin",NA,"aHR",-0.2744,0.3553,"30 days","","7",0.76
+"B03","SURG_EARLY","Early vs delayed surgery","MD","Duration from admission to initial FESS (days), died","survived","continuous_only",1.4,3.109,"end of follow-up","","4",4.055
+"R070","SURG_EARLY","Early vs delayed surgery","MD","Symptom to surgery interval (days)","survivors vs non-survivors","continuous_only",-1,0.5418,"90-day","QC_median_to_mean_Wan","10",0.3679

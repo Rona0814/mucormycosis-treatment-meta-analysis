@@ -1,0 +1,470 @@
+﻿table,column,type_or_unit,definition
+exploratory/data/analysis_rows.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/data/analysis_rows.csv,Exposure,text,Source-coded exposure or contrast numerator. See Reported_direction for T45.
+exploratory/data/analysis_rows.csv,Reference,text,Source-coded reference group or contrast denominator. See Reported_direction for T45.
+exploratory/data/analysis_rows.csv,Subpopulation,text,"Population restriction applying to the estimate, such as cases treated surgically."
+exploratory/data/analysis_rows.csv,Outcome,text,Study-reported outcome and any operational qualification. Check the source definition and time point.
+exploratory/data/analysis_rows.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+exploratory/data/analysis_rows.csv,N_analysed,patients,Number analysed for the specific source estimate when reported.
+exploratory/data/analysis_rows.csv,Effect_type,category,"Source effect metric and adjustment status (e.g. OR, HR, RR, aOR, aHR, aRR, sHR), or a count-only, continuous-only, or descriptive record."
+exploratory/data/analysis_rows.csv,Estimate,"numeric, source scale",Estimate as entered from the report before harmonizing the analytical direction. Consult Effect_type and Reported_direction.
+exploratory/data/analysis_rows.csv,CI_low,"numeric, source scale",Lower reported confidence limit for Estimate.
+exploratory/data/analysis_rows.csv,CI_high,"numeric, source scale",Upper reported confidence limit for Estimate.
+exploratory/data/analysis_rows.csv,P_value,probability or text,P value as reported. May include an inequality.
+exploratory/data/analysis_rows.csv,a_exp_died,patients,Exposed patients who died as defined by the source endpoint.
+exploratory/data/analysis_rows.csv,b_exp_surv,patients,Exposed patients who survived as defined by the source endpoint.
+exploratory/data/analysis_rows.csv,c_ref_died,patients,Reference patients who died as defined by the source endpoint.
+exploratory/data/analysis_rows.csv,d_ref_surv,patients,Reference patients who survived as defined by the source endpoint.
+exploratory/data/analysis_rows.csv,Cont_unit,text,Source unit of a continuous contrast or measurement. Consult any rescaling flag and code-specific convention.
+exploratory/data/analysis_rows.csv,Died_n,patients,Number of patients who died contributing continuous measurements.
+exploratory/data/analysis_rows.csv,Died_mean,source unit,Arithmetic mean among patients who died for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Died_sd,source unit,Standard deviation among patients who died for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Died_median,source unit,Median among patients who died for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Died_q1,source unit,First quartile among patients who died for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Died_q3,source unit,Third quartile among patients who died for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Surv_n,patients,Number of survivors contributing continuous measurements.
+exploratory/data/analysis_rows.csv,Surv_mean,source unit,Arithmetic mean among survivors for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Surv_sd,source unit,Standard deviation among survivors for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Surv_median,source unit,Median among survivors for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Surv_q1,source unit,First quartile among survivors for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Surv_q3,source unit,Third quartile among survivors for a continuous measure. See Cont_unit for source units.
+exploratory/data/analysis_rows.csv,Model,text,Statistical model or estimation method in the original study.
+exploratory/data/analysis_rows.csv,Covariates,text,Covariates extracted from the source model when available.
+exploratory/data/analysis_rows.csv,Severity_adjusted,category,"Y indicates qualifying adjustment, N indicates no qualifying marker in the adjusted model, and NA applies to crude rows."
+exploratory/data/analysis_rows.csv,Variable_selection,category,"Source model selection procedure, e.g. prespecified, univariable_screen, stepwise or NR (not reported)."
+exploratory/data/analysis_rows.csv,Reported_direction,category,"Source estimate orientation relative to the comparison: as_coded, reversed_groups, survival_outcome or per_unit_decrease."
+exploratory/data/analysis_rows.csv,Page,text,Source PDF page locator. Consult Table_Figure when available.
+exploratory/data/analysis_rows.csv,Table_Figure,text,"Source table, figure or other supporting locator when recorded."
+exploratory/data/analysis_rows.csv,Confidence,category,"Extractor-assigned high, medium or low confidence. Indicates extraction clarity."
+exploratory/data/analysis_rows.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+exploratory/data/analysis_rows.csv,Row_No,integer,"Sequential extraction row number within Rec_ID. Together with Rec_ID, identifies a T45 input row."
+exploratory/data/analysis_rows.csv,kind,category,Derived adjustment class: adj or crude.
+exploratory/data/analysis_rows.csv,etype,category,"Derived analytical family: HR if the source label contains HR, RR if it contains RR, and OR otherwise. Consult Effect_type for the original label."
+exploratory/data/analysis_rows.csv,yi,log ratio,Natural-log effect standardized to the coded death comparison by the preparation script. Mean differences are stored separately in md.
+exploratory/data/analysis_rows.csv,se,log ratio,Standard error of the natural-log ratio. The MD standard error is stored in md_se.
+exploratory/data/analysis_rows.csv,effect_source,category,"How the analytical ratio was formed: estimate (reported effect and confidence limits), 2x2 (computed from counts), or blank."
+exploratory/data/analysis_rows.csv,measure,category,"Derived source-row measure: binary (ratio for a grouped exposure), per_unit (ratio per increment), or MD (mean difference)."
+exploratory/data/analysis_rows.csv,zero_cell,Boolean,True when a recorded 2×2 table contains a zero. Check the four cell fields for availability and observed counts.
+exploratory/data/analysis_rows.csv,site,category,"Derived report-level site grouping, e.g. pulmonary, ROCM (rhino-orbital-cerebral) or mixed/other."
+exploratory/data/analysis_rows.csv,tdays,days,Approximate numeric time point used for ranking. In-hospital/discharge maps to 30 by convention. Unparsed entries remain missing.
+exploratory/data/analysis_rows.csv,uncertain_overlap,Boolean,Report flagged for possible cohort overlap in sensitivity analysis.
+exploratory/data/analysis_rows.csv,QC_flags,list,Semicolon-delimited automated processing or QA flags. A blank field has no recorded flag.
+exploratory/data/analysis_rows.csv,Group,category,"Analytical family: Surgery subtype, Antifungal choice, Local/adjunctive, Host correction, Primary comparison cross-check or Secondary factor."
+exploratory/data/analysis_rows.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/data/analysis_rows.csv,yi_cc,log odds ratio,Crude log OR calculated with 0.5 added to each recorded 2×2 cell for continuity-correction sensitivity analysis.
+exploratory/data/analysis_rows.csv,se_cc,log odds ratio,Standard error associated with yi_cc.
+exploratory/data/analysis_rows.csv,md,native unit,"Mean difference for patients who died minus survivors, with available albumin units rescaled to g/dL."
+exploratory/data/analysis_rows.csv,md_se,native unit,Standard error of md.
+exploratory/data/analysis_rows.csv,Study_label,text,"Display label containing first author, year and Rec_ID."
+exploratory/data/analysis_rows.csv,analysable,Boolean,The preparation script found a nonmissing log-ratio or MD input. Additional eligibility and selection rules apply.
+exploratory/reference_results/egger.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/egger.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/egger.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/egger.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/egger.csv,intercept,numeric,Egger test regression intercept from the R implementation.
+exploratory/reference_results/egger.csv,p,probability,Two-sided P value from the R Egger regression test for small-study effects.
+exploratory/reference_results/grade_assessment.csv,Group,category,"Analytical family: Surgery subtype, Antifungal choice, Local/adjunctive, Host correction, Primary comparison cross-check or Secondary factor."
+exploratory/reference_results/grade_assessment.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/grade_assessment.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/grade_assessment.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/grade_assessment.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+exploratory/reference_results/grade_assessment.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/grade_assessment.csv,est,"numeric, ratio or native MD","REML random-effects pooled estimate, exponentiated for ratios and retained on the native scale for MD."
+exploratory/reference_results/grade_assessment.csv,lo,"numeric, scale of est",Lower 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/grade_assessment.csv,hi,"numeric, scale of est",Upper 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/grade_assessment.csv,p,probability,Two-sided P value for the indicated test.
+exploratory/reference_results/grade_assessment.csv,dl_est,"numeric, scale of est",DerSimonian–Laird random-effects pooled estimate.
+exploratory/reference_results/grade_assessment.csv,dl_lo,"numeric, scale of est",Lower 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/grade_assessment.csv,dl_hi,"numeric, scale of est",Upper 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/grade_assessment.csv,dl_p,probability,Two-sided P value for the DerSimonian–Laird pooled estimate.
+exploratory/reference_results/grade_assessment.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+exploratory/reference_results/grade_assessment.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+exploratory/reference_results/grade_assessment.csv,pi_lo,"numeric, scale of est",Lower 95% prediction limit from the R model.
+exploratory/reference_results/grade_assessment.csv,pi_hi,"numeric, scale of est",Upper 95% prediction limit from the R model.
+exploratory/reference_results/grade_assessment.csv,studies,identifier list,Space-delimited contributing Rec_IDs.
+exploratory/reference_results/grade_assessment.csv,E_point,risk-ratio strength,"E-value for the pooled point estimate, using the implementation's common-outcome square-root approximation."
+exploratory/reference_results/grade_assessment.csv,E_CI,risk-ratio strength,"E-value for the interval limit closest to the null, set to 1 if the interval includes the null."
+exploratory/reference_results/grade_assessment.csv,rob,proportion,Proportion of contributing reports rated Serious or Critical overall by the automated rules.
+exploratory/reference_results/grade_assessment.csv,trt,Boolean,"True for treatment-family codes, and false for secondary prognostic factors."
+exploratory/reference_results/grade_assessment.csv,d_rob,integer,Automated bias downgrade in certainty-score points: 0 or −1.
+exploratory/reference_results/grade_assessment.csv,d_inc,integer,Automated inconsistency downgrade in certainty-score points: 0 or −1.
+exploratory/reference_results/grade_assessment.csv,d_imp,integer,Automated imprecision downgrade in certainty-score points: 0 or −1.
+exploratory/reference_results/grade_assessment.csv,d_ind,integer,Automated indirectness downgrade in certainty-score points: 0 or −1.
+exploratory/reference_results/grade_assessment.csv,d_pub,integer,Automated publication-bias downgrade in certainty-score points: 0 or −1.
+exploratory/reference_results/grade_assessment.csv,up,integer,Automated large-effect upgrade in certainty-score points: 0 or 1.
+exploratory/reference_results/grade_assessment.csv,start,integer,Starting value of the exploratory rule-based scoring scheme before any upgrades or downgrades.
+exploratory/reference_results/grade_assessment.csv,score,integer,"Exploratory rule-based certainty score after adjustments, bounded from 1 to 4."
+exploratory/reference_results/grade_assessment.csv,Certainty,ordinal,"Rule-based GRADE category: very low, low, moderate or high."
+exploratory/reference_results/grade_assessment.csv,Label_note,text,Scope note identifying an exploratory comparison where applicable.
+exploratory/reference_results/leave_one_out_details.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/leave_one_out_details.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/leave_one_out_details.csv,Dropped,identifier,Rec_ID omitted in this leave-one-out iteration.
+exploratory/reference_results/leave_one_out_details.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/leave_one_out_details.csv,est,"numeric, ratio or native MD","REML random-effects pooled estimate, exponentiated for ratios and retained on the native scale for MD."
+exploratory/reference_results/leave_one_out_details.csv,lo,"numeric, scale of est",Lower 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/leave_one_out_details.csv,hi,"numeric, scale of est",Upper 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/leave_one_out_details.csv,p,probability,Two-sided P value for the indicated test.
+exploratory/reference_results/leave_one_out_details.csv,dl_est,"numeric, scale of est",DerSimonian–Laird random-effects pooled estimate.
+exploratory/reference_results/leave_one_out_details.csv,dl_lo,"numeric, scale of est",Lower 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/leave_one_out_details.csv,dl_hi,"numeric, scale of est",Upper 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/leave_one_out_details.csv,dl_p,probability,Two-sided P value for the DerSimonian–Laird pooled estimate.
+exploratory/reference_results/leave_one_out_details.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+exploratory/reference_results/leave_one_out_details.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+exploratory/reference_results/leave_one_out_details.csv,pi_lo,"numeric, scale of est",Lower 95% prediction limit from the R model.
+exploratory/reference_results/leave_one_out_details.csv,pi_hi,"numeric, scale of est",Upper 95% prediction limit from the R model.
+exploratory/reference_results/leave_one_out_details.csv,studies,identifier list,Space-delimited contributing Rec_IDs.
+exploratory/reference_results/leave_one_out_summary.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/leave_one_out_summary.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/leave_one_out_summary.csv,k_each,integer,Number of report estimates in each successful leave-one-out refit.
+exploratory/reference_results/leave_one_out_summary.csv,est_min,"numeric, ratio or native MD",Minimum pooled point estimate across successful leave-one-out refits.
+exploratory/reference_results/leave_one_out_summary.csv,est_max,"numeric, ratio or native MD",Maximum pooled point estimate across successful leave-one-out refits.
+exploratory/reference_results/leave_one_out_summary.csv,p_max,probability,Largest pooled P value across successful leave-one-out refits.
+exploratory/reference_results/leave_one_out_summary.csv,n_nonsig,integer,Number of successful leave-one-out refits with P ≥ 0.05.
+exploratory/reference_results/pooled.csv,Group,category,"Analytical family: Surgery subtype, Antifungal choice, Local/adjunctive, Host correction, Primary comparison cross-check or Secondary factor."
+exploratory/reference_results/pooled.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/pooled.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/pooled.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/pooled.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+exploratory/reference_results/pooled.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/pooled.csv,est,"numeric, ratio or native MD","REML random-effects pooled estimate, exponentiated for ratios and retained on the native scale for MD."
+exploratory/reference_results/pooled.csv,lo,"numeric, scale of est",Lower 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/pooled.csv,hi,"numeric, scale of est",Upper 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/pooled.csv,p,probability,Two-sided P value for the indicated test.
+exploratory/reference_results/pooled.csv,dl_est,"numeric, scale of est",DerSimonian–Laird random-effects pooled estimate.
+exploratory/reference_results/pooled.csv,dl_lo,"numeric, scale of est",Lower 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/pooled.csv,dl_hi,"numeric, scale of est",Upper 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/pooled.csv,dl_p,probability,Two-sided P value for the DerSimonian–Laird pooled estimate.
+exploratory/reference_results/pooled.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+exploratory/reference_results/pooled.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+exploratory/reference_results/pooled.csv,pi_lo,"numeric, scale of est",Lower 95% prediction limit from the R model.
+exploratory/reference_results/pooled.csv,pi_hi,"numeric, scale of est",Upper 95% prediction limit from the R model.
+exploratory/reference_results/pooled.csv,studies,identifier list,Space-delimited contributing Rec_IDs.
+exploratory/reference_results/pooled.csv,E_point,risk-ratio strength,"E-value for the pooled point estimate, using the implementation's common-outcome square-root approximation."
+exploratory/reference_results/pooled.csv,E_CI,risk-ratio strength,"E-value for the interval limit closest to the null, set to 1 if the interval includes the null."
+exploratory/reference_results/primary_r_vs_python.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+exploratory/reference_results/primary_r_vs_python.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+exploratory/reference_results/primary_r_vs_python.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/primary_r_vs_python.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+exploratory/reference_results/primary_r_vs_python.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+exploratory/reference_results/primary_r_vs_python.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+exploratory/reference_results/primary_r_vs_python.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+exploratory/reference_results/primary_r_vs_python.csv,DL_OR,"numeric, ratio",Historical exponentiated DerSimonian–Laird estimate. The OR header can include HRs in mixed pools.
+exploratory/reference_results/primary_r_vs_python.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+exploratory/reference_results/primary_r_vs_python.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+exploratory/reference_results/primary_r_vs_python.csv,PI_lo,"numeric, ratio","Lower 95% prediction limit from the historical Python model, available for k ≥ 3."
+exploratory/reference_results/primary_r_vs_python.csv,PI_hi,"numeric, ratio","Upper 95% prediction limit from the historical Python model, available for k ≥ 3."
+exploratory/reference_results/primary_r_vs_python.csv,k_R,integer,Number of report estimates in the R reanalysis of the same inputs.
+exploratory/reference_results/primary_r_vs_python.csv,OR_R,"numeric, ratio",Exponentiated REML estimate from the R reanalysis.
+exploratory/reference_results/primary_r_vs_python.csv,HK_lo_R,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,HK_hi_R,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,HK_P_R,probability,Two-sided Hartung–Knapp P value from R.
+exploratory/reference_results/primary_r_vs_python.csv,DL_OR_R,"numeric, ratio",Exponentiated DerSimonian–Laird estimate from R.
+exploratory/reference_results/primary_r_vs_python.csv,DL_lo_R,"numeric, ratio",Lower 95% DerSimonian–Laird confidence limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,DL_hi_R,"numeric, ratio",Upper 95% DerSimonian–Laird confidence limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,I2_R,percent,R implementation's I-squared heterogeneity statistic.
+exploratory/reference_results/primary_r_vs_python.csv,tau2_R,log-ratio variance,R implementation's between-study variance estimate.
+exploratory/reference_results/primary_r_vs_python.csv,PI_lo_R,"numeric, ratio",Lower 95% prediction limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,PI_hi_R,"numeric, ratio",Upper 95% prediction limit from R.
+exploratory/reference_results/primary_r_vs_python.csv,diff_OR,ratio units,Absolute difference between OR and OR_R.
+exploratory/reference_results/primary_r_vs_python.csv,diff_lo,ratio units,Absolute difference between HK_lo and HK_lo_R.
+exploratory/reference_results/primary_r_vs_python.csv,diff_hi,ratio units,Absolute difference between HK_hi and HK_hi_R.
+exploratory/reference_results/primary_r_vs_python.csv,diff_I2,percentage points,Absolute difference between I2 and I2_R.
+exploratory/reference_results/primary_r_vs_python.csv,diff_PI_lo,ratio units,Absolute difference between PI_lo and PI_lo_R.
+exploratory/reference_results/primary_r_vs_python.csv,match_2dp,Boolean,Whether the point estimate and both Hartung–Knapp limits match when rounded to two decimal places.
+exploratory/reference_results/qualitative_k_lt_3.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+exploratory/reference_results/qualitative_k_lt_3.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/qualitative_k_lt_3.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/qualitative_k_lt_3.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/qualitative_k_lt_3.csv,Exposure,text,Source-coded exposure or contrast numerator. See Reported_direction for T45.
+exploratory/reference_results/qualitative_k_lt_3.csv,Reference,text,Source-coded reference group or contrast denominator. See Reported_direction for T45.
+exploratory/reference_results/qualitative_k_lt_3.csv,Effect_type,category,"Source effect metric and adjustment status (e.g. OR, HR, RR, aOR, aHR, aRR, sHR), or a count-only, continuous-only, or descriptive record."
+exploratory/reference_results/qualitative_k_lt_3.csv,yi,"numeric, log ratio or native MD","Analytical input effect on a log-ratio scale or original mean-difference scale, as appropriate to the table."
+exploratory/reference_results/qualitative_k_lt_3.csv,se,"numeric, same scale as yi",Standard error of the analytical input.
+exploratory/reference_results/qualitative_k_lt_3.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+exploratory/reference_results/qualitative_k_lt_3.csv,QC_flags,list,Semicolon-delimited automated processing or QA flags. A blank field has no recorded flag.
+exploratory/reference_results/qualitative_k_lt_3.csv,Page,text,Source PDF page locator. Consult Table_Figure when available.
+exploratory/reference_results/qualitative_k_lt_3.csv,ES,"numeric, exp(yi)","Exponentiated yi as exported by the historical script. For Measure = MD, use yi on the original difference scale."
+exploratory/reference_results/robins_i_assessment.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+exploratory/reference_results/robins_i_assessment.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/robins_i_assessment.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/robins_i_assessment.csv,kind,category,Derived adjustment class: adj or crude.
+exploratory/reference_results/robins_i_assessment.csv,sev,Y or N,Y only when kind is adj and the extraction flags severity adjustment. N also includes crude estimates.
+exploratory/reference_results/robins_i_assessment.csv,D1,ordinal,Rule-based confounding domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,D2,ordinal,"Rule-based participant selection domain judgment, including immortal-time considerations where applicable."
+exploratory/reference_results/robins_i_assessment.csv,D3,ordinal,Rule-based exposure or intervention classification domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,D4,ordinal,Rule-based deviation from intended intervention domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,D5,ordinal,Rule-based missing-data domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,D6,ordinal,Rule-based outcome measurement domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,D7,ordinal,Rule-based selection of the reported result domain judgment.
+exploratory/reference_results/robins_i_assessment.csv,Overall,ordinal,Worst assessed domain under the rule-based procedure. NI domains are excluded from this calculation.
+exploratory/reference_results/sensitivity.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/sensitivity.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/sensitivity.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/sensitivity.csv,Analysis,category,Name of the sensitivity analysis applied to this row.
+exploratory/reference_results/sensitivity.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+exploratory/reference_results/sensitivity.csv,est,"numeric, ratio or native MD","REML random-effects pooled estimate, exponentiated for ratios and retained on the native scale for MD."
+exploratory/reference_results/sensitivity.csv,lo,"numeric, scale of est",Lower 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/sensitivity.csv,hi,"numeric, scale of est",Upper 95% Hartung–Knapp confidence limit.
+exploratory/reference_results/sensitivity.csv,p,probability,Two-sided P value for the indicated test.
+exploratory/reference_results/sensitivity.csv,dl_est,"numeric, scale of est",DerSimonian–Laird random-effects pooled estimate.
+exploratory/reference_results/sensitivity.csv,dl_lo,"numeric, scale of est",Lower 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/sensitivity.csv,dl_hi,"numeric, scale of est",Upper 95% CI for the corresponding DerSimonian–Laird estimate.
+exploratory/reference_results/sensitivity.csv,dl_p,probability,Two-sided P value for the DerSimonian–Laird pooled estimate.
+exploratory/reference_results/sensitivity.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+exploratory/reference_results/sensitivity.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+exploratory/reference_results/sensitivity.csv,pi_lo,"numeric, scale of est",Lower 95% prediction limit from the R model.
+exploratory/reference_results/sensitivity.csv,pi_hi,"numeric, scale of est",Upper 95% prediction limit from the R model.
+exploratory/reference_results/sensitivity.csv,studies,identifier list,Space-delimited contributing Rec_IDs.
+exploratory/reference_results/study_estimates.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+exploratory/reference_results/study_estimates.csv,Study_label,text,"Display label containing first author, year and Rec_ID."
+exploratory/reference_results/study_estimates.csv,Code,category,Protocol comparison or prognostic-factor code. See constructs.csv.
+exploratory/reference_results/study_estimates.csv,Label,text,Display label for the comparison or prognostic factor.
+exploratory/reference_results/study_estimates.csv,Group,category,"Analytical family: Surgery subtype, Antifungal choice, Local/adjunctive, Host correction, Primary comparison cross-check or Secondary factor."
+exploratory/reference_results/study_estimates.csv,Measure,category,"Synthesis measure: binary or per_unit (ratio), or MD (mean difference)."
+exploratory/reference_results/study_estimates.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+exploratory/reference_results/study_estimates.csv,Exposure,text,Source-coded exposure or contrast numerator. See Reported_direction for T45.
+exploratory/reference_results/study_estimates.csv,Reference,text,Source-coded reference group or contrast denominator. See Reported_direction for T45.
+exploratory/reference_results/study_estimates.csv,Effect_type,category,"Source effect metric and adjustment status (e.g. OR, HR, RR, aOR, aHR, aRR, sHR), or a count-only, continuous-only, or descriptive record."
+exploratory/reference_results/study_estimates.csv,kind,category,Derived adjustment class: adj or crude.
+exploratory/reference_results/study_estimates.csv,sev,Y or N,Y only when kind is adj and the extraction flags severity adjustment. N also includes crude estimates.
+exploratory/reference_results/study_estimates.csv,etype,category,"Derived software effect-family label: OR, HR or RR as applicable. Use the source Effect_type to identify the reported metric."
+exploratory/reference_results/study_estimates.csv,yi,"numeric, log ratio or native MD","Analytical input effect on a log-ratio scale or original mean-difference scale, as appropriate to the table."
+exploratory/reference_results/study_estimates.csv,se,"numeric, same scale as yi",Standard error of the analytical input.
+exploratory/reference_results/study_estimates.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+exploratory/reference_results/study_estimates.csv,N_analysed,patients,Number analysed for the specific source estimate when reported.
+exploratory/reference_results/study_estimates.csv,site,category,"Derived report-level site grouping, e.g. pulmonary, ROCM (rhino-orbital-cerebral) or mixed/other."
+exploratory/reference_results/study_estimates.csv,uncertain_overlap,Boolean,Report flagged for possible cohort overlap in sensitivity analysis.
+exploratory/reference_results/study_estimates.csv,QC_flags,list,Semicolon-delimited automated processing or QA flags. A blank field has no recorded flag.
+exploratory/reference_results/study_estimates.csv,Page,text,Source PDF page locator. Consult Table_Figure when available.
+main/data/T38_table1.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/data/T38_table1.csv,First_author,text,First author as entered in the historical primary-analysis table.
+main/data/T38_table1.csv,Year,year or text,Publication year as recorded in the study source.
+main/data/T38_table1.csv,Country,text,Study setting country or countries as recorded.
+main/data/T38_table1.csv,Source,text,Search or review stream that contributed the report.
+main/data/T38_table1.csv,Site,category,Infection-site classification used in the historical primary-analysis table.
+main/data/T38_table1.csv,N,patients or text,Sample size recorded for the historical report-characteristics table. May differ from comparison-specific sample size.
+main/data/T38_table1.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+main/data/T42_reextraction_combined.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/data/T42_reextraction_combined.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/data/T42_reextraction_combined.csv,Exposure,text,Source-coded exposure or contrast numerator. See Reported_direction for T45.
+main/data/T42_reextraction_combined.csv,Reference,text,Source-coded reference group or contrast denominator. See Reported_direction for T45.
+main/data/T42_reextraction_combined.csv,Outcome,text,Historical endpoint label. Consult source and row notes for how deaths and discharge outcomes were classified.
+main/data/T42_reextraction_combined.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+main/data/T42_reextraction_combined.csv,Effect_type,category,"Historical source metric or availability label, including OR, HR, adjusted or crude forms and 2×2-derived estimates."
+main/data/T42_reextraction_combined.csv,Estimate,"numeric, recorded scale",Extracted ratio recorded for the primary-analysis contrast. See Note and Effect_type for orientation or recoding.
+main/data/T42_reextraction_combined.csv,CI_low,"numeric, source scale",Lower reported confidence limit for Estimate.
+main/data/T42_reextraction_combined.csv,CI_high,"numeric, source scale",Upper reported confidence limit for Estimate.
+main/data/T42_reextraction_combined.csv,a_exp_died,patients,Exposed patients who died as defined by the source endpoint.
+main/data/T42_reextraction_combined.csv,b_exp_surv,patients,Exposed patients who survived as defined by the source endpoint.
+main/data/T42_reextraction_combined.csv,c_ref_died,patients,Reference patients who died as defined by the source endpoint.
+main/data/T42_reextraction_combined.csv,d_ref_surv,patients,Reference patients who survived as defined by the source endpoint.
+main/data/T42_reextraction_combined.csv,Model,text,Statistical model or estimation method in the original study.
+main/data/T42_reextraction_combined.csv,Covariates,text,Covariates extracted from the source model when available.
+main/data/T42_reextraction_combined.csv,Severity_adjusted,category,"Severity classification carried from source. Y indicates qualifying covariate adjustment, N indicates no classified severity adjustment, and time-dependent indicates exposure modelling with a time-dependent covariate."
+main/data/T42_reextraction_combined.csv,Usable,category,"Historical analysis eligibility flag: Y, N, crude only or overlap. Selection rules apply within each layer."
+main/data/T42_reextraction_combined.csv,Note,text,Context or qualification for the record.
+main/data/T42_reextraction_combined.csv,Source,source locator,"Citation, page, table or figure support for this historical extraction record when recorded."
+main/data/T42_treatment_summary.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/data/T42_treatment_summary.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/data/T42_treatment_summary.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/data/T42_treatment_summary.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/data/T42_treatment_summary.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/data/T42_treatment_summary.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/data/T42_treatment_summary.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+main/data/T42_treatment_summary.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/data/extraction_all_Study.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/data/extraction_all_Study.csv,Design,text,Study design as recorded in the respective extraction.
+main/reference/T43_control_risk.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_control_risk.csv,median_control_risk,proportion,Median mortality proportion across available non-surgery arms used by the historical calculation.
+main/reference/T43_control_risk.csv,n_studies,integer,Number of reference-arm mortality proportions contributing to the control risk distribution.
+main/reference/T43_control_risk.csv,q25,proportion,25th percentile of the included non-surgery arm mortality proportions.
+main/reference/T43_control_risk.csv,q75,proportion,75th percentile of the included non-surgery arm mortality proportions.
+main/reference/T43_egger.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_egger.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_egger.csv,Egger_intercept,numeric,Intercept from the Python Egger regression of standardized effects on precision.
+main/reference/T43_egger.csv,SE,numeric,Standard error of the Python Egger intercept.
+main/reference/T43_egger.csv,P,probability,Two-sided P value for the Python Egger intercept test.
+main/reference/T43_evalues.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_evalues.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_evalues.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/reference/T43_evalues.csv,HK_hi,"numeric, ratio","Upper Hartung–Knapp confidence limit of the analyzed protective association, used to calculate its confidence-limit E-value."
+main/reference/T43_evalues.csv,E_point,risk-ratio strength,"E-value for the pooled point estimate, using the implementation's common-outcome square-root approximation."
+main/reference/T43_evalues.csv,E_CI,risk-ratio strength,"E-value for the interval limit closest to the null, set to 1 if the interval includes the null."
+main/reference/T43_grade_sof.csv,Outcome,text,"Death outcome, treatment contrast and analysis specification for the rule-based certainty assessment."
+main/reference/T43_grade_sof.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_grade_sof.csv,OR_HK,formatted ratio and CI,"Pooled ratio plus 95% Hartung–Knapp CI, formatted for the summary of findings."
+main/reference/T43_grade_sof.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/reference/T43_grade_sof.csv,PI,formatted ratio interval,"95% prediction interval, formatted as two ratio-scale limits."
+main/reference/T43_grade_sof.csv,Assumed_control_risk,"deaths per 1000, formatted","Baseline risk used in the illustrative absolute-effect calculation, with source or assumption."
+main/reference/T43_grade_sof.csv,Risk_difference,"deaths per 1000, formatted",Illustrative absolute risk difference and interval from the baseline risk and pooled ratio. Negative values mean fewer deaths in the exposed group.
+main/reference/T43_grade_sof.csv,RoB_distribution,formatted counts,Number of included reports by rule-based overall risk-of-bias rating.
+main/reference/T43_grade_sof.csv,Risk_of_bias,text,Rule-based GRADE risk-of-bias domain rationale.
+main/reference/T43_grade_sof.csv,Inconsistency,text,Rule-based GRADE inconsistency domain rationale.
+main/reference/T43_grade_sof.csv,Indirectness,text,Rule-based GRADE indirectness domain rationale.
+main/reference/T43_grade_sof.csv,Imprecision,text,Rule-based GRADE imprecision domain rationale.
+main/reference/T43_grade_sof.csv,Publication_bias,text,Rule-based GRADE publication-bias domain rationale.
+main/reference/T43_grade_sof.csv,Upgrade,text,Rule-based GRADE rationale for upgrading certainty or leaving the rating unchanged.
+main/reference/T43_grade_sof.csv,Certainty,ordinal,"Rule-based GRADE category: very low, low, moderate or high."
+main/reference/T43_grade_sof.csv,Notes,text,Additional context accompanying the summary-of-findings estimate.
+main/reference/T43_loo.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_loo.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_loo.csv,Dropped,identifier,Rec_ID omitted in this leave-one-out iteration.
+main/reference/T43_loo.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_loo.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/reference/T43_loo.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_loo.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_loo.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+main/reference/T43_loo.csv,DL_OR,"numeric, ratio",Historical exponentiated DerSimonian–Laird estimate. The OR header can include HRs in mixed pools.
+main/reference/T43_loo.csv,DL_lo,"numeric, ratio",Lower 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_loo.csv,DL_hi,"numeric, ratio",Upper 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_loo.csv,DL_P,probability,Two-sided DerSimonian–Laird P value in the historical Python output.
+main/reference/T43_loo.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/reference/T43_loo.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+main/reference/T43_loo.csv,PI_lo,"numeric, ratio","Lower 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_loo.csv,PI_hi,"numeric, ratio","Upper 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_prisma_counts_v2.csv,Item,category,Historical PRISMA count ID or full-text exclusion reason. oth denotes the dated four-database union including PubMed.
+main/reference/T43_prisma_counts_v2.csv,n,integer,Number of records or reports for the specified PRISMA item.
+main/reference/T43_reextraction_combined.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/reference/T43_reextraction_combined.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_reextraction_combined.csv,Exposure,text,Source-coded exposure or contrast numerator. See Reported_direction for T45.
+main/reference/T43_reextraction_combined.csv,Reference,text,Source-coded reference group or contrast denominator. See Reported_direction for T45.
+main/reference/T43_reextraction_combined.csv,Outcome,text,Historical endpoint label. Consult source and row notes for how deaths and discharge outcomes were classified.
+main/reference/T43_reextraction_combined.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+main/reference/T43_reextraction_combined.csv,Effect_type,category,"Historical source metric or availability label, including OR, HR, adjusted or crude forms and 2×2-derived estimates."
+main/reference/T43_reextraction_combined.csv,Estimate,"numeric, recorded scale",Extracted ratio recorded for the primary-analysis contrast. See Note and Effect_type for orientation or recoding.
+main/reference/T43_reextraction_combined.csv,CI_low,"numeric, source scale",Lower reported confidence limit for Estimate.
+main/reference/T43_reextraction_combined.csv,CI_high,"numeric, source scale",Upper reported confidence limit for Estimate.
+main/reference/T43_reextraction_combined.csv,a_exp_died,patients,Exposed patients who died as defined by the source endpoint.
+main/reference/T43_reextraction_combined.csv,b_exp_surv,patients,Exposed patients who survived as defined by the source endpoint.
+main/reference/T43_reextraction_combined.csv,c_ref_died,patients,Reference patients who died as defined by the source endpoint.
+main/reference/T43_reextraction_combined.csv,d_ref_surv,patients,Reference patients who survived as defined by the source endpoint.
+main/reference/T43_reextraction_combined.csv,Model,text,Statistical model or estimation method in the original study.
+main/reference/T43_reextraction_combined.csv,Covariates,text,Covariates extracted from the source model when available.
+main/reference/T43_reextraction_combined.csv,Severity_adjusted,category,"Severity classification carried from source. Y indicates qualifying covariate adjustment, N indicates no classified severity adjustment, and time-dependent indicates exposure modelling with a time-dependent covariate."
+main/reference/T43_reextraction_combined.csv,Usable,category,"Historical analysis eligibility flag: Y, N, crude only or overlap. Selection rules apply within each layer."
+main/reference/T43_reextraction_combined.csv,Note,text,Context or qualification for the record.
+main/reference/T43_reextraction_combined.csv,Source,source locator,"Citation, page, table or figure support for this historical extraction record when recorded."
+main/reference/T43_robins_i.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/reference/T43_robins_i.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_robins_i.csv,Estimate_used,category,Whether the historical risk-of-bias script found an adjusted or crude estimate for this report and construct.
+main/reference/T43_robins_i.csv,Severity_adjusted,category,Source extraction classification of severity adjustment. Y indicates a qualifying model covariate and N indicates no qualifying indicator was identified.
+main/reference/T43_robins_i.csv,D1,ordinal,Rule-based confounding domain judgment.
+main/reference/T43_robins_i.csv,D2,ordinal,"Rule-based participant selection domain judgment, including immortal-time considerations where applicable."
+main/reference/T43_robins_i.csv,D3,ordinal,Rule-based exposure or intervention classification domain judgment.
+main/reference/T43_robins_i.csv,D4,ordinal,Rule-based deviation from intended intervention domain judgment.
+main/reference/T43_robins_i.csv,D5,ordinal,Rule-based missing-data domain judgment.
+main/reference/T43_robins_i.csv,D6,ordinal,Rule-based outcome measurement domain judgment.
+main/reference/T43_robins_i.csv,D7,ordinal,Rule-based selection of the reported result domain judgment.
+main/reference/T43_robins_i.csv,Overall,ordinal,Worst assessed domain under the rule-based procedure. NI domains are excluded from this calculation.
+main/reference/T43_robins_i.csv,D1_support,text,Support for the D1 judgment generated from the historical rules and extracted model information.
+main/reference/T43_robins_i.csv,D2_support,text,Support for the D2 judgment generated from the historical rules.
+main/reference/T43_robins_i.csv,D3_support,text,Support for the D3 judgment generated from the historical rules.
+main/reference/T43_robins_i.csv,D4_support,text,Support for the D4 judgment generated from the historical rules.
+main/reference/T43_robins_i.csv,D5_support,text,Support for the D5 judgment generated from the historical rules and analysed sample size.
+main/reference/T43_robins_i.csv,D6_support,text,Support for the D6 judgment generated from the historical rules.
+main/reference/T43_robins_i.csv,D7_support,text,Support for the D7 judgment generated from the historical rules and model-selection information.
+main/reference/T43_sensitivity.csv,Analysis,category,Name of the sensitivity analysis applied to this row.
+main/reference/T43_sensitivity.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_sensitivity.csv,Studies,identifier list,Space-delimited contributing Rec_IDs.
+main/reference/T43_sensitivity.csv,Note,text,Historical sensitivity-analysis specification or interpretation note.
+main/reference/T43_sensitivity.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_sensitivity.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/reference/T43_sensitivity.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_sensitivity.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_sensitivity.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+main/reference/T43_sensitivity.csv,DL_OR,"numeric, ratio",Historical exponentiated DerSimonian–Laird estimate. The OR header can include HRs in mixed pools.
+main/reference/T43_sensitivity.csv,DL_lo,"numeric, ratio",Lower 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_sensitivity.csv,DL_hi,"numeric, ratio",Upper 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_sensitivity.csv,DL_P,probability,Two-sided DerSimonian–Laird P value in the historical Python output.
+main/reference/T43_sensitivity.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/reference/T43_sensitivity.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+main/reference/T43_sensitivity.csv,PI_lo,"numeric, ratio","Lower 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_sensitivity.csv,PI_hi,"numeric, ratio","Upper 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_study_characteristics.csv,,category,Unnamed export index holding the characteristic or summary-statistic key.
+main/reference/T43_study_characteristics.csv,value,text,"Serialized count, statistic or frequency mapping for the index key."
+main/reference/T43_table1.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/reference/T43_table1.csv,First_author,text,First author as entered in the historical primary-analysis table.
+main/reference/T43_table1.csv,Year,year or text,Publication year as recorded in the study source.
+main/reference/T43_table1.csv,Country,text,Study setting country or countries as recorded.
+main/reference/T43_table1.csv,Source,text,Search or review stream that contributed the report.
+main/reference/T43_table1.csv,Design,text,Study design as recorded in the respective extraction.
+main/reference/T43_table1.csv,Site,category,Infection-site classification used in the historical primary-analysis table.
+main/reference/T43_table1.csv,N,patients or text,Sample size recorded for the historical report-characteristics table. May differ from comparison-specific sample size.
+main/reference/T43_table1.csv,Timepoint,text,Study-reported outcome assessment time or follow-up window.
+main/reference/T43_table1.csv,Surgery,category,"Highest available selected estimate class for the surgical comparison: adjusted (severity), adjusted or crude. Blank if the report did not contribute."
+main/reference/T43_table1.csv,Combination_AF,category,"Highest available selected estimate class for the combination comparison: adjusted (severity), adjusted or crude. Blank if the report did not contribute."
+main/reference/T43_table1.csv,Timing,category,"Highest available selected estimate class for the timing comparison: adjusted (severity), adjusted or crude. Blank if the report did not contribute."
+main/reference/T43_treatment_per_study.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+main/reference/T43_treatment_per_study.csv,yi,log ratio,Natural logarithm of the selected study estimate (OR or HR as encoded).
+main/reference/T43_treatment_per_study.csv,se,log ratio,Standard error of yi on the log-ratio scale.
+main/reference/T43_treatment_per_study.csv,kind,category,Derived adjustment class: adj or crude.
+main/reference/T43_treatment_per_study.csv,sev,category,"Severity classification carried from source. Y indicates qualifying covariate adjustment, N indicates no classified severity adjustment, and time-dependent indicates exposure modelling with a time-dependent covariate."
+main/reference/T43_treatment_per_study.csv,usable,category,"Analysis-row copy of the historical Usable flag, with crude only also assigned to eligible count-derived companion estimates."
+main/reference/T43_treatment_per_study.csv,etype,category,"Derived software effect-family label: OR, HR or RR as applicable. Use the source Effect_type to identify the reported metric."
+main/reference/T43_treatment_per_study.csv,exposure,text,Study-level exposure wording copied from the historical extraction.
+main/reference/T43_treatment_per_study.csv,site,category,"Derived report-level site grouping, e.g. pulmonary, ROCM (rhino-orbital-cerebral) or mixed/other."
+main/reference/T43_treatment_per_study.csv,rank,0 or 1,Within-layer ordering by preferred adjustment type. Zero marks preferred kind and one marks the alternative.
+main/reference/T43_treatment_per_study.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_treatment_per_study.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_treatment_per_study.csv,ES,"numeric, ratio",Exponentiated study log effect.
+main/reference/T43_treatment_per_study.csv,lo,"numeric, scale of est",Lower 95% Hartung–Knapp confidence limit.
+main/reference/T43_treatment_per_study.csv,hi,"numeric, scale of est",Upper 95% Hartung–Knapp confidence limit.
+main/reference/T43_treatment_summary.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_treatment_summary.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_treatment_summary.csv,Studies,identifier list,Space-delimited contributing Rec_IDs.
+main/reference/T43_treatment_summary.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_treatment_summary.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/reference/T43_treatment_summary.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_treatment_summary.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_treatment_summary.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+main/reference/T43_treatment_summary.csv,DL_OR,"numeric, ratio",Historical exponentiated DerSimonian–Laird estimate. The OR header can include HRs in mixed pools.
+main/reference/T43_treatment_summary.csv,DL_lo,"numeric, ratio",Lower 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_treatment_summary.csv,DL_hi,"numeric, ratio",Upper 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_treatment_summary.csv,DL_P,probability,Two-sided DerSimonian–Laird P value in the historical Python output.
+main/reference/T43_treatment_summary.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/reference/T43_treatment_summary.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+main/reference/T43_treatment_summary.csv,PI_lo,"numeric, ratio","Lower 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_treatment_summary.csv,PI_hi,"numeric, ratio","Upper 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_vs_T42_comparison.csv,Construct,category,"Primary treatment construct: surgery, combination_af or af_timing. See constructs.csv."
+main/reference/T43_vs_T42_comparison.csv,Layer,category,"Analysis stratum or subset such as all estimates, adjusted, severity-adjusted, crude, site, exposure-time scale, or overlap sensitivity."
+main/reference/T43_vs_T42_comparison.csv,Studies,identifier list,Space-delimited contributing Rec_IDs.
+main/reference/T43_vs_T42_comparison.csv,k,integer,Number of report estimates contributing to this result after implementation-specific selection.
+main/reference/T43_vs_T42_comparison.csv,OR,"numeric, ratio","Historical pooled REML estimate, exponentiated. The OR header can represent a synthesis mixing ORs and HRs."
+main/reference/T43_vs_T42_comparison.csv,HK_lo,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_vs_T42_comparison.csv,HK_hi,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit of the historical Python estimate.
+main/reference/T43_vs_T42_comparison.csv,HK_P,probability,Two-sided Hartung–Knapp P value of the historical Python estimate. Reported zeroes can reflect rounding.
+main/reference/T43_vs_T42_comparison.csv,DL_OR,"numeric, ratio",Historical exponentiated DerSimonian–Laird estimate. The OR header can include HRs in mixed pools.
+main/reference/T43_vs_T42_comparison.csv,DL_lo,"numeric, ratio",Lower 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_vs_T42_comparison.csv,DL_hi,"numeric, ratio",Upper 95% DerSimonian–Laird confidence limit in the historical Python output.
+main/reference/T43_vs_T42_comparison.csv,DL_P,probability,Two-sided DerSimonian–Laird P value in the historical Python output.
+main/reference/T43_vs_T42_comparison.csv,I2,percent,I-squared estimate of heterogeneity. The historical Python and R formulas can yield different values.
+main/reference/T43_vs_T42_comparison.csv,tau2,model-scale variance,Estimated between-study variance on the model fitting scale.
+main/reference/T43_vs_T42_comparison.csv,PI_lo,"numeric, ratio","Lower 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_vs_T42_comparison.csv,PI_hi,"numeric, ratio","Upper 95% prediction limit from the historical Python model, available for k ≥ 3."
+main/reference/T43_vs_T42_comparison.csv,k_T42,integer,Number of report estimates in the corresponding T42 result.
+main/reference/T43_vs_T42_comparison.csv,OR_T42,"numeric, ratio","Exponentiated REML estimate in the corresponding T42 result, under its legacy OR header."
+main/reference/T43_vs_T42_comparison.csv,HK_lo_T42,"numeric, ratio",Lower 95% Hartung–Knapp confidence limit in the corresponding T42 result.
+main/reference/T43_vs_T42_comparison.csv,HK_hi_T42,"numeric, ratio",Upper 95% Hartung–Knapp confidence limit in the corresponding T42 result.
+main/reference/T43_vs_T42_comparison.csv,HK_P_T42,probability,Two-sided Hartung–Knapp P value in the corresponding T42 result.
+main/reference/T43_vs_T42_comparison.csv,I2_T42,percent,I-squared for the corresponding T42 result.
+studies.csv,Rec_ID,identifier,"Internal bibliographic report identifier. Join to studies.csv where present. A report may describe more than one population, and distinct reports may overlap."
+studies.csv,First_Author,text,First author from the report roster.
+studies.csv,Year,year or text,Publication year as recorded in the study source.
+studies.csv,Title,text,Article title from the report roster.
+studies.csv,Journal,text,Journal or publication venue from the report roster.
+studies.csv,PMID,identifier,PubMed identifier when available. Read as text.
+studies.csv,DOI,identifier,Digital object identifier when available. Read as text.
+studies.csv,Country,text,Study setting country or countries as recorded.
+studies.csv,Design,text,Study design as recorded in the respective extraction.
+studies.csv,Centres,text,Study centre configuration and number when extracted.
+studies.csv,Period,text,Calendar time covered by the enrolled population.
+studies.csv,Population,text,Population or cohort description in the T45 study-characteristics extraction.
+studies.csv,Site_mix,text,Source description of infection sites or their distribution.
+studies.csv,Diagnosis_criteria,text,Reported diagnostic criteria or microbiological diagnostic basis.
+studies.csv,N_mucor_roster,patients or text,Mucormycosis sample size recorded in the report roster.
+studies.csv,N_total_extracted,patients or text,Study-level mucormycosis sample size from the T45 study-characteristics extraction. May differ from the roster or individual analyses.
+studies.csv,N_deaths_extracted,patients or text,Study-level deaths from the T45 study-characteristics extraction. Interpret alongside Mortality_timepoint and Population.
+studies.csv,Mortality_timepoint,text,Outcome time point for the study-level deaths when recorded.
+studies.csv,Characteristics_page,text,PDF page locator supporting the study-characteristics extraction.
+studies.csv,In_primary_quantitative,Yes or No,Whether Rec_ID is listed in the T43 primary-analysis Table 1.
+studies.csv,Extraction_row_count,integer,Number of T45 extraction rows for Rec_ID. Zero records the absence of extraction rows in this snapshot.

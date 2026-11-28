@@ -1,0 +1,38 @@
+﻿Item,n
+pm1,182
+pm2,1739
+oth,4035
+dup,875
+pre_excl,1242
+pre_conf,907
+scr_pm,1921
+scr_oth,1918
+ex_pm,1496
+ex_oth_kw,1751
+ex_oth_ta,138
+sought_pm,425
+sought_oth,29
+notret_pm,13
+notret_oth,4
+ident,5956
+screened,3839
+excluded_ta,3385
+sought,454
+notret,17
+assessed,437
+ft_excl,172
+ft_incl,265
+overlap,4
+review,261
+pooled,46
+zerocell,3
+FT exclusion: Mucormycosis data not separable from other moulds (E6),68
+FT exclusion: Case report or <10 patients (E2),37
+FT exclusion: No extractable factor-death data (E7),33
+FT exclusion: Review or systematic review (E1),11
+FT exclusion: Literature-pooled case series (E8),8
+FT exclusion: No mortality outcome (E4),5
+FT exclusion: Animal or in-vitro study (E3),4
+FT exclusion: Incidence only (E5),3
+FT exclusion: Duplicate report of an included study,2
+FT exclusion: Preprint,1

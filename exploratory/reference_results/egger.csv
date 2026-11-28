@@ -1,0 +1,20 @@
+"Code","Label","Measure","k","intercept","p"
+"AF_AZOLE1L","First-line isavuconazole/posaconazole vs AmB","binary",14,-0.3807,0.4995
+"AF_BREAKTHROUGH","Breakthrough on mould-active prophylaxis","binary",11,0.5943,0.5295
+"AF_LIPID","Lipid vs conventional AmB","binary",11,-0.4424,0.8985
+"EX_COMB","Combination vs monotherapy","binary",35,-0.8508,0.09163
+"EX_SURG","Any surgery vs none","binary",83,0.02699,1.565e-14
+"S01","Age","binary",35,-0.02406,0.0007448
+"S01","Age","per_unit",25,0.008357,0.05007
+"S01","Age","MD",35,2.285,0.3269
+"S02","Male sex","binary",91,-0.02957,0.2514
+"S03","Diabetes","binary",84,0.3949,0.0373
+"S03_DKA","DKA at presentation","binary",18,0.2283,0.6219
+"S04","Haematological malignancy","binary",40,0.2238,0.004888
+"S05","Neutropenia","binary",31,0.6289,0.3374
+"S06","Transplantation (HSCT/SOT)","binary",48,-0.2166,0.09291
+"S07","Chronic kidney disease/ESRD","binary",28,-4.107,3.603e-07
+"S09","COVID-19-associated","binary",27,0.08843,0.622
+"S10","Disseminated/CNS/orbital involvement","binary",83,0.7165,0.1414
+"S11","ICU/mechanical ventilation","binary",32,0.3032,0.0009195
+"SURG_EXENT","Orbital exenteration vs none","binary",22,-0.07587,0.161

@@ -1,0 +1,38 @@
+analysis,code,family,exposure,reference,measure_or_unit,interpretation
+T43,surgery,Primary treatment,Any surgery or debridement,No surgical intervention,Ratio,Typically adjunctive to antifungal treatment. Consult source wording and selection strata.
+T43,combination_af,Primary treatment,Combination systemic antifungal therapy,Single-agent antifungal therapy,Ratio,The exact regimen and reference definition vary by report.
+T43,af_timing,Primary treatment,Longer time to antifungal treatment or diagnosis,Earlier treatment or diagnosis,"Ratio per additional day, or categorical ratio",Per-day and categorical delays are synthesized in separate strata. Time zero and cutoffs vary. Some categorical rows concern diagnosis timing.
+T45,SURG_COMPLETE,Exploratory surgery subtype,Complete or radical resection,Partial resection or incomplete debridement,Ratio,Typically restricted to operated patients. Definition follows source.
+T45,SURG_EXENT,Exploratory surgery subtype,Orbital exenteration,No orbital exenteration,Ratio,"Usually rhino-orbital-cerebral cases, potentially restricted to orbital involvement."
+T45,SURG_EARLY,Exploratory surgery subtype,Early surgery,Delayed surgery,"Categorical ratio, or ratio per reported timing increment","Check the source threshold, time origin and direction."
+T45,SURG_ENDO,Exploratory surgery subtype,Endoscopic surgery,Open surgery,Ratio,Comparison among operated patients.
+T45,SURG_REPEAT,Exploratory surgery subtype,Repeated debridement (typically at least twice),Single debridement,Categorical ratio or ratio per additional procedure,Check timing and definition of repeat surgery.
+T45,AF_LIPID,Exploratory antifungal choice,Liposomal or lipid-complex amphotericin B,Amphotericin B deoxycholate,Ratio,Intended first-line formulation contrast.
+T45,AF_AZOLE1L,Exploratory antifungal choice,First-line isavuconazole or posaconazole monotherapy,First-line amphotericin-based therapy,Ratio,Study-specific dosing and regimens.
+T45,AF_STEPDOWN,Exploratory antifungal choice,Step-down to an oral azole after amphotericin B,Continued amphotericin B or no step-down,Ratio,Treatment classification may occur after baseline.
+T45,AF_HIGHDOSE,Exploratory antifungal choice,High-dose amphotericin B,Standard-dose amphotericin B,Ratio,Use study-specific dose cutoff and formulation.
+T45,AF_BREAKTHROUGH,Exploratory antifungal choice,Breakthrough disease during mould-active prophylaxis,No prior prophylaxis,Ratio,Prior exposure context grouped with antifungal comparisons.
+T45,ADJ_TRAMB,Exploratory local or adjunctive therapy,Transcutaneous retrobulbar amphotericin B injection,No retrobulbar injection,Ratio,Consult source population and local treatment definition.
+T45,ADJ_IRRIG,Exploratory local or adjunctive therapy,"Local amphotericin B irrigation, packing or lavage","No local irrigation, packing or lavage",Ratio,Defined by the protocol. Zero extraction rows in this snapshot.
+T45,ADJ_HBOT,Exploratory local or adjunctive therapy,Hyperbaric oxygen,No hyperbaric oxygen,Ratio,Study-defined exposure window.
+T45,ADJ_IRONCHEL,Exploratory local or adjunctive therapy,Iron chelation as coded by the source,No iron chelation,Ratio,Consult Exposure and the study for agent and indication.
+T45,ADJ_GCSF,Exploratory local or adjunctive therapy,"G-CSF, GM-CSF or granulocyte transfusion",None of the coded adjunct,Ratio,Agent or procedure varies by study.
+T45,HOST_GLYC,Exploratory host correction,Glycaemic control achieved or ketoacidosis corrected,Control or correction not achieved,Ratio,Definitions vary. Ketoacidosis at presentation is coded separately as S03_DKA.
+T45,HOST_IMMUNO,Exploratory host correction,Taper or withdrawal of corticosteroids or other immunosuppression,Continuation of immunosuppression,Ratio,May include transplant recipients.
+T45,EX_SURG,Primary-comparison cross-check,Any surgery or debridement,No surgery or debridement,Ratio,Corresponding surgery comparison in the full-text re-extraction.
+T45,EX_COMB,Primary-comparison cross-check,Combination antifungal treatment,Single-agent antifungal treatment,Ratio,Corresponding combination therapy comparison in the full-text re-extraction.
+T45,EX_TIME_DAY,Primary-comparison cross-check,Longer antifungal-treatment delay,Earlier antifungal treatment,Ratio per additional day,Per-day timing comparison in the full-text re-extraction. The time origin is study-defined.
+T45,EX_TIME_CAT,Primary-comparison cross-check,Delayed antifungal treatment or diagnosis,Earlier antifungal treatment or diagnosis,Categorical ratio,Categorical timing comparison in the full-text re-extraction. Cutoffs are study-defined.
+T45,S01,Secondary prognostic factor,Older age,Younger age,"Categorical ratio, ratio per year where rescaled, or MD in years",Age thresholds and units are study-defined. MD compares age in deaths versus survivors.
+T45,S02,Secondary prognostic factor,Male,Female,Ratio,Sex classification as reported.
+T45,S03,Secondary prognostic factor,Diabetes,No diabetes,Ratio,Ketoacidosis at presentation has a separate subcode.
+T45,S03_DKA,Secondary prognostic factor subcode,Diabetic ketoacidosis at presentation,No diabetic ketoacidosis at presentation,Ratio,Subcode of S03. Corrections during treatment are coded HOST_GLYC.
+T45,S04,Secondary prognostic factor,Haematological malignancy,No haematological malignancy,Ratio,Source-defined population and malignancy scope.
+T45,S05,Secondary prognostic factor,Neutropenia,No neutropenia,Ratio,Neutrophil thresholds and timing are study-defined.
+T45,S06,Secondary prognostic factor,Haematopoietic stem-cell or solid-organ transplant,No corresponding transplant,Ratio,The transplant population is study-defined.
+T45,S07,Secondary prognostic factor,Chronic kidney disease or end-stage renal disease,No corresponding renal disease,Ratio,Source-defined baseline renal disease.
+T45,S08,Secondary prognostic factor,"Acute kidney injury, acute renal deterioration or creatinine",No acute renal dysfunction or lower creatinine,"Categorical ratio, ratio per reported increment, or native-unit MD",Continuous creatinine units can vary by report.
+T45,S09,Secondary prognostic factor,COVID-19-associated mucormycosis,Non-COVID-19-associated mucormycosis,Ratio,COVID association is defined in the report.
+T45,S10,Secondary prognostic factor,"Disseminated, CNS/intracranial or orbital involvement",Localized disease or absence of specified involvement,Ratio,Exposure and Reference record the anatomical contrast.
+T45,S11,Secondary prognostic factor,ICU admission or mechanical ventilation,No corresponding ICU admission or ventilation,Ratio,Components and timing can vary.
+T45,S12,Secondary prognostic factor,Hypoalbuminaemia or measured albumin,Normal albumin or source-defined increment contrast,"Categorical ratio, ratio per reported increment, or MD in g/dL where units support conversion",Albumin contrasts and units are study-defined. Some per-increment estimates have no stated unit. MD compares albumin in deaths versus survivors.

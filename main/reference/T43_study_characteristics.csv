@@ -1,0 +1,15 @@
+﻿,value
+studies,46
+year_min,2006
+year_max,2026
+patients_sum_excl_R005_subgroup,7654
+N_median,74.0
+N_min,10
+N_max,1733
+countries,"{'India': 13, 'United States': 9, 'France': 4, 'South Korea': 4, 'China': 3, 'Türkiye': 2, 'Lebanon': 2, 'Pakistan': 2, 'Iran': 2, 'Taiwan': 1, 'Australia': 1, 'Spain': 1, 'Japan': 1, 'Multinational (ID-IRI study)': 1}"
+sites,"{'mixed': 30, 'ROCM': 8, 'pulmonary': 8}"
+surgery,"{'crude': 23, 'adjusted (severity)': 10, 'adjusted': 9, 'none': 4}"
+combination,"{'none': 38, 'adjusted (severity)': 6, 'crude': 2}"
+timing,"{'none': 38, 'crude': 6, 'adjusted (severity)': 2}"
+prospective,2
+multicentre,10

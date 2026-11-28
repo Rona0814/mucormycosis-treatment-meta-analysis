@@ -1,0 +1,41 @@
+﻿Rec_ID,First_author,Year,Country,Source,Site,N,Timepoint
+R002,Abdulkader RS,2025,India,Primary,mixed,686,long-term
+R005,Muthu V,2024,India,Primary,pulmonary,122,12 weeks
+R008,Nehara HR,2022,India,Primary,ROCM,105,in-hospital
+R012,Lin E,2017,United States,Primary,pulmonary,35,28 days
+R048,Kennedy KJ,2016,Australia,Primary,mixed,74,180 days
+R063,Das,2024,India,Primary,ROCM,290,2 years
+R064,Jeong,2015,South Korea,Primary,mixed,24,180 days
+R067,Luo,2026,China,Primary,mixed,49,NR
+R070,Çiçek,2026,Türkiye,Primary,mixed,280,90 days
+R072,Claustre,2020,France,Primary,mixed,74,NR
+R078,Zhang,2026,China,Primary,mixed,46,NR
+R081,Hong,2013,South Korea,Primary,mixed,64,180 days
+R093,Allaw,2023,Lebanon,Primary,mixed,43,in-hospital
+R136,Prabhakar N,2026,India,Primary,pulmonary,193,12 weeks
+S0142,Sims CR,2007,United States,Supplement,mixed,16,NR
+S0184,Jung SH,2009,South Korea,Supplement,ROCM,12,NR
+S0221,Shoham S,2010,United States,Supplement,mixed,28,NR
+S0273,Llorente A,2011,Spain,Supplement,mixed,25,NR
+S0314,Ikram,2011,Pakistan,Supplement,ROCM,36,NR
+S0335,Xhaard,2012,France,Supplement,mixed,29,NR
+S0555,Kyvernitakis,2016,United States,Supplement,mixed,106,12 weeks; 6 weeks
+S0635,Dolatabadi,2018,Iran,Supplement,mixed,208,NR
+S0674,Jenks,2018,United States,Supplement,mixed,10,180 days
+S0677,El Zein,2018,Lebanon,Supplement,mixed,20,NR
+S0727,Choi,2019,South Korea,Supplement,pulmonary,20,NR
+S0770,Patel A,2020,India,Supplement,mixed,465,in-hospital
+S0800,Son HJ,2020,United States,Supplement,pulmonary,25,90 days
+S0867,Jestin M,2021,France,Supplement,mixed,26,90 days
+S0904,Patel A,2021,India,Supplement,mixed,187,6 weeks
+S1037,Cag Y,2022,United States,Supplement,mixed,74,NR
+S1195,Muthu V,2023,India,Supplement,mixed,1733,12 weeks
+S1295,Singh A,2023,India,Supplement,ROCM,181,median 176 d
+S1314,Tashiro M,2023,Japan,Supplement,mixed,99,4 weeks
+S1394,Khalid R,2024,Pakistan,Supplement,pulmonary,53,in-hospital
+S1417,Sahin M,2024,Multinational (ID-IRI study),Supplement,ROCM,162,NR
+S1434,Wang J,2024,China,Supplement,mixed,95,6 weeks
+S1466,Wurster S,2024,United States,Supplement,pulmonary,44,84 days
+S1584,Badali H,2025,Iran,Supplement,mixed,601,NR
+S1654,Powell C,2026,United States,Supplement,pulmonary,86,NR
+S1669,Öztürk Belik H,2026,Türkiye,Supplement,mixed,86,NR
