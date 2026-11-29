@@ -1,0 +1,50 @@
+﻿Rec_ID,First_author,Year,Country,Source,Design,Site,N,Timepoint,Surgery,Combination_AF,Timing
+B06,Wang J-L,2006,Taiwan,Supplementary search 2026-11,Retrospective single-centre cohort (NTUH 1986-2003); surgery analysis in 29 rhinocerebral cases,ROCM,39,in-hospital,crude,,
+B09,Gouzien L,2024,France,Supplementary search 2026-11,"Nationwide prospective surveillance (RESSIF 2012-2022), nested cross-sectional analysis",mixed,550,90 days,adjusted (severity),crude,
+B10,Meshram HS,2022,India,Supplementary search 2026-11,"Retrospective multicentre cohort (18 centres), kidney transplant recipients with CAM; surgery analysis in 56 ROCM",ROCM,61,study follow-up (median 60 d),crude,,adjusted (severity)
+B14,Bennishirur WAA,2026,India,Supplementary search 2026-11,Retrospective single-centre cohort (Solapur 2021-2022),mixed,270,in-hospital,adjusted,,
+B17,Balappa,2024,India,Supplementary search 2026-11,Retrospective single-centre (Bangalore 2021); all 80 deaths + 50 sampled survivors,mixed,130,in-hospital,crude,,
+B22,Bharathi,2022,India,Supplementary search 2026-11,"Retrospective single-centre cohort (AIIMS Patna, CAM)",mixed,214,in-hospital,crude,,
+R002,Abdulkader RS,2025,India,Primary,Ambispective multicentre observational cohort,mixed,686,long-term,adjusted (severity),adjusted (severity),
+R005,Muthu V,2024,India,Primary,Retrospective/observational cohort,pulmonary,122,12 weeks,adjusted (severity),,
+R008,Nehara HR,2021,India,Primary,Prospective observational study,ROCM,105,in-hospital,adjusted (severity),,
+R012,Lin E,2017,United States,Primary,Retrospective/observational cohort,pulmonary,35,28 days,adjusted,,
+R048,Kennedy KJ,2016,Australia,Primary,Retrospective/observational cohort,mixed,74,180 days,crude,,
+R063,Das,2024,India,Primary,Prospective single-center observational cohort,ROCM,290,2 years,crude,,
+R064,Jeong,2015,South Korea,Primary,Retrospective two-center cohort,mixed,24,180 days,crude,,crude
+R067,Luo,2026,China,Primary,Retrospective single-center HSCT cohort,mixed,49,NR,,crude,
+R070,Çiçek,2026,Türkiye,Primary,Multicenter retrospective cohort,mixed,280,90 days,crude,,crude
+R072,Claustre,2020,France,Primary,Multicenter retrospective ICU cohort,mixed,74,NR,adjusted,,
+R078,Zhang,2026,China,Primary,Retrospective single-center cohort,pulmonary,46,NR,,,crude
+R081,Hong,2013,South Korea,Primary,Retrospective single-center cohort,mixed,64,180 days,adjusted (severity),,
+R093,Allaw,2023,Lebanon,Primary,Retrospective single-center cohort,mixed,43,in-hospital,crude,,
+R136,Prabhakar N,2026,India,Primary,NR (to check),pulmonary,193,12 weeks,adjusted,,
+S0142,Sims CR,2007,United States,Supplement,retrospective chart review,mixed,16,NR,crude,,
+S0184,Jung SH,2009,South Korea,Supplement,retrospective case series,ROCM,12,NR,crude,,
+S0221,Shoham S,2010,United States,Supplement,retrospective case series,mixed,28,NR,crude,,
+S0273,Llorente A,2011,Spain,Supplement,retrospective multicentre cohort,mixed,25,NR,,,crude
+S0314,Ikram,2011,Pakistan,Supplement,Retrospective single-center case series,ROCM,36,NR,crude,,
+S0335,Xhaard,2012,France,Supplement,Retrospective multicenter national cohort,mixed,29,NR,crude,,crude
+S0555,Kyvernitakis,2016,United States,Supplement,Retrospective cohort with propensity-score analysis,mixed,106,12 weeks; 6 weeks,crude,adjusted (severity),adjusted (severity)
+S0635,Dolatabadi,2018,Iran,Supplement,Retrospective multicenter epidemiology cohort,mixed,208,NR,crude,,
+S0674,Jenks,2018,United States,Supplement,Retrospective single-center cohort,mixed,10,180 days,crude,,
+S0677,El Zein,2018,Lebanon,Supplement,Retrospective single-center cohort,mixed,20,NR,crude,,
+S0727,Choi,2019,South Korea,Supplement,Retrospective single-center cohort,pulmonary,20,NR,adjusted,,
+S0770,Patel A,2020,India,Supplement,Prospective multicentre observational study,mixed,465,in-hospital,adjusted (severity),,
+S0800,Son HJ,2020,South Korea,Supplement,Retrospective cohort,pulmonary,49,90 days,crude,,
+S0867,Jestin M,2021,France,Supplement,Retrospective multicenter ICU cohort,mixed,26,90 days,crude,adjusted (severity),
+S0904,Patel A,2021,India,Supplement,Review/observational report,mixed,187,6 weeks,adjusted (severity),adjusted (severity),
+S1037,Cag Y,2022,Multinational (six countries),Supplement,Retrospective observational study; multicentre,ROCM,74,NR,adjusted,,
+S1195,Muthu V,2023,India,Supplement,Retrospective/observational (abstract),mixed,1733,12 weeks,adjusted (severity),adjusted (severity),
+S1295,Singh A,2023,India,Supplement,Ambispective observational analytical study,ROCM,181,median 176 d,adjusted (severity),,crude
+S1314,Tashiro M,2023,Japan,Supplement,NR (to check),mixed,99,4 weeks,adjusted,,
+S1394,Khalid R,2024,Pakistan,Supplement,NR (to check),pulmonary,53,in-hospital,adjusted (severity),,
+S1417,Sahin M,2024,Multinational (ID-IRI study),Supplement,NR (to check),ROCM,162,NR,adjusted,,
+S1434,Wang J,2024,China,Supplement,NR (to check),mixed,95,6 weeks,,adjusted (severity),
+S1466,Wurster S,2024,United States,Supplement,NR (to check),pulmonary,44,84 days,adjusted,,
+S1584,Badali H,2025,Iran,Supplement,NR (to check),mixed,601,NR,crude,,
+S1654,Powell C,2026,United States,Supplement,NR (to check),pulmonary,86,NR,crude,,
+S1669,Öztürk Belik H,2026,Türkiye,Supplement,NR (to check),mixed,86,NR,crude,,
+CAN-01247,Lu B,2024,United States,Screening audit 2026-11,"Retrospective single-centre cohort (Stanford 2009-2022), immunocompromised adults (HM, HSCT, SOT)",mixed,82,6 weeks,adjusted (severity),adjusted (severity),
+CAN-00349,Guo YF,2026,China,Screening audit 2026-11,"Retrospective single-centre cohort (2016-2023), pulmonary mucormycosis",pulmonary,47,in-hospital,crude,crude,
+CAN-03920,Gupta DP,2022,India,Screening audit 2026-11,"Prospective cross-sectional single-centre study (Ahmedabad, Mar-Dec 2020), COVID-19-associated ROCM",ROCM,70,study period,crude,,

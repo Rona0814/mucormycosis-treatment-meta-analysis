@@ -2,3 +2,6 @@ numpy==1.26.4
 pandas==2.3.3
 scipy==1.10.1
 matplotlib==3.9.4
+
+# R 4.5.3 with metafor 5.0.1 and jsonlite (tested with 2.0.0) for the CID release. See README.md for installation.
+# Historical exploratory workflow also uses dplyr, tidyr, ggplot2, writexl and svglite.

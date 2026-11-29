@@ -1,0 +1,55 @@
+﻿Item,n
+pm1,182
+pm2,1739
+oth,4035
+dup,875
+pre_excl,1242
+pre_conf,907
+scr_pm,1921
+scr_oth,1918
+ex_pm,1496
+ex_oth_kw,1751
+ex_oth_ta,138
+sought_pm,425
+sought_oth,29
+notret_pm,13
+notret_oth,4
+ident,5956
+screened,3839
+excluded_ta,3385
+sought,454
+notret,17
+assessed,437
+ft_excl,172
+ft_incl,265
+overlap,4
+FT exclusion: Mucormycosis data not separable from other moulds (E6),68
+FT exclusion: Case report or <10 patients (E2),37
+FT exclusion: No extractable factor-death data (E7),33
+FT exclusion: Review or systematic review (E1),11
+FT exclusion: Literature-pooled case series (E8),8
+FT exclusion: No mortality outcome (E4),5
+FT exclusion: Animal or in-vitro study (E3),4
+FT exclusion: Incidence only (E5),3
+FT exclusion: Duplicate report of an included study,2
+FT exclusion: Preprint,1
+db_retained,261
+audit_identified,38
+audit_identified_missed_before_fulltext,37
+audit_identified_at_retrieval,1
+audit_removed_duplicate_or_included,4
+audit_excluded_ta,18
+audit_sought,16
+audit_notret,1
+audit_assessed,15
+audit_ft_excl,6
+audit_excl: composite death-or-progression outcome (CAN-00387),1
+audit_excl: mixed mould data (CAN-02074),1
+audit_excl: incidence only / no separable deaths (CAN-02070),1
+audit_excl: conference abstract (CAN-03166),1
+audit_excl: duplicate of included report R075 (CAN-00235),1
+"audit_excl: no usable comparative effect estimate (CAN-00087)",1
+audit_included,9
+review,270
+pooled,49
+zerocell,4

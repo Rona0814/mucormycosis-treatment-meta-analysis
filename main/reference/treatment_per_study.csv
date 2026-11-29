@@ -1,0 +1,238 @@
+"Rec_ID","yi","se","kind","sev","usable","etype","exposure","site","rank","Construct","Layer","ES","lo","hi"
+"B06",-2.30258509299405,0.941040677069882,"crude","N","Y","OR","eradicative surgery","ROCM",1,"surgery","all (adjusted if available)",0.1,0.0158113883008419,0.632455532033676
+"B09",-1.30933331998376,0.363274155383352,"adj","Y","Y","OR","surgical treatment (landmark day 1)","other/mixed",0,"surgery","all (adjusted if available)",0.27,0.132476412994918,0.550286638594274
+"B10",-0.718464988544235,0.689086165577095,"crude","N","Y","OR","antifungal + surgery (ROCM)","ROCM",1,"surgery","all (adjusted if available)",0.4875,0.126302699887166,1.88164029915681
+"B14",-1.51959720843431,0.351958060990291,"adj","N","Y","HR","surgical treatment","other/mixed",0,"surgery","all (adjusted if available)",0.2188,0.109762646019428,0.436154208523058
+"B17",-0.341245515373871,0.362345338664704,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","all (adjusted if available)",0.710884353741497,0.349433370036076,1.44621724119334
+"B22",-3.09581573211097,0.428214326807615,"crude","N","Y","OR","surgery (endoscopic or open) + antifungal","other/mixed",1,"surgery","all (adjusted if available)",0.0452380952380952,0.0195434358192373,0.104714712382177
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","all (adjusted if available)",0.1,0.0591607978309962,0.169030850945703
+"R008",-0.7080577932957,1.10527222744366,"adj","Y","Y","OR","antifungal + surgery","ROCM",0,"surgery","all (adjusted if available)",0.4926,0.0564504871261544,4.29854147153274
+"R012",-1.38629436111989,0.971087369839367,"adj","N","Y","OR","combination medical and surgical intervention","pulmonary",0,"surgery","all (adjusted if available)",0.25,0.0372677996249965,1.67705098312484
+"R048",-1.23787435600162,0.515547279336282,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","all (adjusted if available)",0.29,0.105573591075278,0.796600732658919
+"R063",-1.17118298150295,0.241678907893925,"crude","N","Y","HR","surgical + medical","ROCM",1,"surgery","all (adjusted if available)",0.31,0.193036953213944,0.497832142499119
+"R064",-0.762140052046897,0.88730016753159,"crude","N","Y","OR","surgical treatment","other/mixed",1,"surgery","all (adjusted if available)",0.466666666666667,0.0819825892559836,2.65639057944102
+"R070",1.06503599313451,0.342876134434819,"crude","time-dependent","crude only","OR","any debridement (aggressive or limited)","other/mixed",1,"surgery","all (adjusted if available)",2.90094339622642,1.48141656665581,5.68069291077728
+"R072",-0.342490308946776,0.1959307369217,"adj","N","Y","OR","surgical intervention","other/mixed",0,"surgery","all (adjusted if available)",0.71,0.483591588783622,1.04240853582247
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","all (adjusted if available)",0.12,0.0212132034355964,0.678822509939086
+"R093",-1.69644928942373,0.76508400542263,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all (adjusted if available)",0.183333333333333,0.0409250088264125,0.821285372317841
+"R136",-0.755022584278033,0.587394156376032,"adj","N","Y","OR","combined medical-surgical management","pulmonary",0,"surgery","all (adjusted if available)",0.47,0.148627050027914,1.48627050027914
+"S0142",-1.6094379124341,1.26491106406735,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all (adjusted if available)",0.2,0.0167616188582324,2.38640434067346
+"S0184",-0.847297860387204,1.57359158493889,"crude","N","Y","OR","combined medical+surgical","ROCM",1,"surgery","all (adjusted if available)",0.428571428571429,0.0196134962237157,9.36464704164605
+"S0221",0.677398823591806,0.793075188092689,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","all (adjusted if available)",1.96875,0.416017253396598,9.31686493974554
+"S0314",-3.29583686600433,0.942809041582063,"crude","N","Y","OR","surgery + amphotericin B","ROCM",1,"surgery","all (adjusted if available)",0.037037037037037,0.00583580777009062,0.235056082469549
+"S0335",-0.776528789498996,0.427830755333652,"crude","N","Y","HR","treatment with surgery","other/mixed",1,"surgery","all (adjusted if available)",0.46,0.198875342536874,1.06398308257227
+"S0555",-0.786673238570769,0.423921435826854,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all (adjusted if available)",0.455357142857143,0.198382309726569,1.04520472534477
+"S0635",-0.965080896043587,0.729209182433979,"crude","N","Y","OR","surgery + amphotericin B","other/mixed",1,"surgery","all (adjusted if available)",0.380952380952381,0.0912337035579867,1.59069193613355
+"S0674",-1.09861228866811,1.4142135623731,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","all (adjusted if available)",0.333333333333333,0.0208485501376167,5.3294406746604
+"S0677",-1.25276296849537,1.23201345076145,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all (adjusted if available)",0.285714285714286,0.0255400024617989,3.19626645233592
+"S0727",-2.73799407747528,1.25090498662159,"adj","N","Y","OR","pulmonary resection","pulmonary",0,"surgery","all (adjusted if available)",0.0647,0.00557330049947487,0.751097128244642
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","all (adjusted if available)",0.52,0.375174845083678,0.720730623450223
+"S0800",-1.83258146374831,0.844706414540616,"crude","N","Y","OR","surgery with antifungal therapy","pulmonary",1,"surgery","all (adjusted if available)",0.16,0.0305556387402314,0.837815900941828
+"S0867",-0.154150679827258,0.994029797388005,"crude","N","Y","OR","curative surgery","other/mixed",1,"surgery","all (adjusted if available)",0.857142857142857,0.122156889279675,6.01434664785021
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","all (adjusted if available)",0.77,0.409447904142757,1.44804746587073
+"S1037",-1.77844845516838,0.932018446499144,"adj","N","Y","OR","surgical debridement","other/mixed",0,"surgery","all (adjusted if available)",0.1689,0.0271818825506991,1.04949353477603
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","all (adjusted if available)",0.2,0.144016459964619,0.277746029931766
+"S1295",-2.52572864430826,0.47087415573937,"adj","Y","Y","HR","endoscopic debridement","ROCM",0,"surgery","all (adjusted if available)",0.08,0.031788776569561,0.201328918273887
+"S1314",-2.20727491318972,1.14217775879546,"adj","N","Y","HR","resection of infected lesions","other/mixed",0,"surgery","all (adjusted if available)",0.11,0.0117260393995586,1.03189146716115
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","all (adjusted if available)",1.876,0.264227734656958,13.3194798970257
+"S1417",-1.10866262452161,0.28025823690513,"adj","N","Y","HR","surgery","ROCM",0,"surgery","all (adjusted if available)",0.33,0.190525588832577,0.571576766497729
+"S1584",-0.798507696217772,0.554783602419429,"crude","N","Y","OR","surgery + antifungal","other/mixed",1,"surgery","all (adjusted if available)",0.45,0.151694969054229,1.33491572767722
+"S1654",-1.59750934156883,0.473330134034261,"crude","N","Y","OR","surgical resection","pulmonary",1,"surgery","all (adjusted if available)",0.2024,0.0800393888961827,0.5118199996896
+"S1669",-1.31676829847128,0.605987961413913,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","all (adjusted if available)",0.268,0.0817160616967621,0.878945931909075
+"B09",-1.30933331998376,0.363274155383352,"adj","Y","Y","OR","surgical treatment (landmark day 1)","other/mixed",0,"surgery","adjusted estimates only",0.27,0.132476412994918,0.550286638594274
+"B14",-1.51959720843431,0.351958060990291,"adj","N","Y","HR","surgical treatment","other/mixed",0,"surgery","adjusted estimates only",0.2188,0.109762646019428,0.436154208523058
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","adjusted estimates only",0.1,0.0591607978309962,0.169030850945703
+"R008",-0.7080577932957,1.10527222744366,"adj","Y","Y","OR","antifungal + surgery","ROCM",0,"surgery","adjusted estimates only",0.4926,0.0564504871261544,4.29854147153274
+"R012",-1.38629436111989,0.971087369839367,"adj","N","Y","OR","combination medical and surgical intervention","pulmonary",0,"surgery","adjusted estimates only",0.25,0.0372677996249965,1.67705098312484
+"R072",-0.342490308946776,0.1959307369217,"adj","N","Y","OR","surgical intervention","other/mixed",0,"surgery","adjusted estimates only",0.71,0.483591588783622,1.04240853582247
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","adjusted estimates only",0.12,0.0212132034355964,0.678822509939086
+"R136",-0.755022584278033,0.587394156376032,"adj","N","Y","OR","combined medical-surgical management","pulmonary",0,"surgery","adjusted estimates only",0.47,0.148627050027914,1.48627050027914
+"S0727",-2.73799407747528,1.25090498662159,"adj","N","Y","OR","pulmonary resection","pulmonary",0,"surgery","adjusted estimates only",0.0647,0.00557330049947487,0.751097128244642
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","adjusted estimates only",0.52,0.375174845083678,0.720730623450223
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","adjusted estimates only",0.77,0.409447904142757,1.44804746587073
+"S1037",-1.77844845516838,0.932018446499144,"adj","N","Y","OR","surgical debridement","other/mixed",0,"surgery","adjusted estimates only",0.1689,0.0271818825506991,1.04949353477603
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","adjusted estimates only",0.2,0.144016459964619,0.277746029931766
+"S1295",-2.52572864430826,0.47087415573937,"adj","Y","Y","HR","endoscopic debridement","ROCM",0,"surgery","adjusted estimates only",0.08,0.031788776569561,0.201328918273887
+"S1314",-2.20727491318972,1.14217775879546,"adj","N","Y","HR","resection of infected lesions","other/mixed",0,"surgery","adjusted estimates only",0.11,0.0117260393995586,1.03189146716115
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","adjusted estimates only",1.876,0.264227734656958,13.3194798970257
+"S1417",-1.10866262452161,0.28025823690513,"adj","N","Y","HR","surgery","ROCM",0,"surgery","adjusted estimates only",0.33,0.190525588832577,0.571576766497729
+"S1466",-1.07880966137193,0.501951565227479,"adj","N","Y","HR","surgical therapy of lesions","pulmonary",0,"surgery","adjusted estimates only",0.34,0.127118605188014,0.909386944806563
+"B09",-1.30933331998376,0.363274155383352,"adj","Y","Y","OR","surgical treatment (landmark day 1)","other/mixed",0,"surgery","severity-adjusted only",0.27,0.132476412994918,0.550286638594274
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","severity-adjusted only",0.1,0.0591607978309962,0.169030850945703
+"R008",-0.7080577932957,1.10527222744366,"adj","Y","Y","OR","antifungal + surgery","ROCM",0,"surgery","severity-adjusted only",0.4926,0.0564504871261544,4.29854147153274
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","severity-adjusted only",0.12,0.0212132034355964,0.678822509939086
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","severity-adjusted only",0.52,0.375174845083678,0.720730623450223
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","severity-adjusted only",0.77,0.409447904142757,1.44804746587073
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","severity-adjusted only",0.2,0.144016459964619,0.277746029931766
+"S1295",-2.52572864430826,0.47087415573937,"adj","Y","Y","HR","endoscopic debridement","ROCM",0,"surgery","severity-adjusted only",0.08,0.031788776569561,0.201328918273887
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","severity-adjusted only",1.876,0.264227734656958,13.3194798970257
+"B14",-1.51959720843431,0.351958060990291,"adj","N","Y","HR","surgical treatment","other/mixed",0,"surgery","adjusted, not severity-adjusted",0.2188,0.109762646019428,0.436154208523058
+"R012",-1.38629436111989,0.971087369839367,"adj","N","Y","OR","combination medical and surgical intervention","pulmonary",0,"surgery","adjusted, not severity-adjusted",0.25,0.0372677996249965,1.67705098312484
+"R072",-0.342490308946776,0.1959307369217,"adj","N","Y","OR","surgical intervention","other/mixed",0,"surgery","adjusted, not severity-adjusted",0.71,0.483591588783622,1.04240853582247
+"R136",-0.755022584278033,0.587394156376032,"adj","N","Y","OR","combined medical-surgical management","pulmonary",0,"surgery","adjusted, not severity-adjusted",0.47,0.148627050027914,1.48627050027914
+"S0727",-2.73799407747528,1.25090498662159,"adj","N","Y","OR","pulmonary resection","pulmonary",0,"surgery","adjusted, not severity-adjusted",0.0647,0.00557330049947487,0.751097128244642
+"S1037",-1.77844845516838,0.932018446499144,"adj","N","Y","OR","surgical debridement","other/mixed",0,"surgery","adjusted, not severity-adjusted",0.1689,0.0271818825506991,1.04949353477603
+"S1314",-2.20727491318972,1.14217775879546,"adj","N","Y","HR","resection of infected lesions","other/mixed",0,"surgery","adjusted, not severity-adjusted",0.11,0.0117260393995586,1.03189146716115
+"S1417",-1.10866262452161,0.28025823690513,"adj","N","Y","HR","surgery","ROCM",0,"surgery","adjusted, not severity-adjusted",0.33,0.190525588832577,0.571576766497729
+"S1466",-1.07880966137193,0.501951565227479,"adj","N","Y","HR","surgical therapy of lesions","pulmonary",0,"surgery","adjusted, not severity-adjusted",0.34,0.127118605188014,0.909386944806563
+"B06",-2.30258509299405,0.941040677069882,"crude","N","Y","OR","eradicative surgery","ROCM",0,"surgery","crude only",0.1,0.0158113883008419,0.632455532033676
+"B09",-1.46967597005894,0.313435055335793,"crude","N","Y","OR","surgical treatment (landmark day 1)","other/mixed",0,"surgery","crude only",0.23,0.124430409584106,0.425137232745694
+"B10",-0.718464988544235,0.689086165577095,"crude","N","Y","OR","antifungal + surgery (ROCM)","ROCM",0,"surgery","crude only",0.4875,0.126302699887166,1.88164029915681
+"B14",-1.82088445369963,0.370826395500889,"crude","N","crude only","OR","surgical treatment","other/mixed",0,"surgery","crude only",0.161882510013351,0.0782611326901028,0.334852642013151
+"B17",-0.341245515373871,0.362345338664704,"crude","N","Y","OR","surgery","other/mixed",0,"surgery","crude only",0.710884353741497,0.349433370036076,1.44621724119334
+"B22",-3.09581573211097,0.428214326807615,"crude","N","Y","OR","surgery (endoscopic or open) + antifungal","other/mixed",0,"surgery","crude only",0.0452380952380952,0.0195434358192373,0.104714712382177
+"R048",-1.23787435600162,0.515547279336282,"crude","N","Y","OR","surgery","other/mixed",0,"surgery","crude only",0.29,0.105573591075278,0.796600732658919
+"R063",-1.17118298150295,0.241678907893925,"crude","N","Y","HR","surgical + medical","ROCM",0,"surgery","crude only",0.31,0.193036953213944,0.497832142499119
+"R064",-0.762140052046897,0.88730016753159,"crude","N","Y","OR","surgical treatment","other/mixed",0,"surgery","crude only",0.466666666666667,0.0819825892559836,2.65639057944102
+"R070",1.06503599313451,0.342876134434819,"crude","time-dependent","crude only","OR","any debridement (aggressive or limited)","other/mixed",0,"surgery","crude only",2.90094339622642,1.48141656665581,5.68069291077728
+"R072",-1.21721803107596,0.536122094848548,"crude","N","crude only","OR","surgical intervention","other/mixed",0,"surgery","crude only",0.296052631578947,0.103517216514068,0.846691628854888
+"R093",-1.69644928942373,0.76508400542263,"crude","N","Y","OR","surgical debridement","other/mixed",0,"surgery","crude only",0.183333333333333,0.0409250088264125,0.821285372317841
+"S0142",-1.6094379124341,1.26491106406735,"crude","N","Y","OR","surgical debridement","other/mixed",0,"surgery","crude only",0.2,0.0167616188582324,2.38640434067346
+"S0184",-0.847297860387204,1.57359158493889,"crude","N","Y","OR","combined medical+surgical","ROCM",0,"surgery","crude only",0.428571428571429,0.0196134962237157,9.36464704164605
+"S0221",0.677398823591806,0.793075188092689,"crude","N","Y","OR","surgery","other/mixed",0,"surgery","crude only",1.96875,0.416017253396598,9.31686493974554
+"S0314",-3.29583686600433,0.942809041582063,"crude","N","Y","OR","surgery + amphotericin B","ROCM",0,"surgery","crude only",0.037037037037037,0.00583580777009062,0.235056082469549
+"S0335",-0.776528789498996,0.427830755333652,"crude","N","Y","HR","treatment with surgery","other/mixed",0,"surgery","crude only",0.46,0.198875342536874,1.06398308257227
+"S0555",-0.786673238570769,0.423921435826854,"crude","N","Y","OR","surgical debridement","other/mixed",0,"surgery","crude only",0.455357142857143,0.198382309726569,1.04520472534477
+"S0635",-0.965080896043587,0.729209182433979,"crude","N","Y","OR","surgery + amphotericin B","other/mixed",0,"surgery","crude only",0.380952380952381,0.0912337035579867,1.59069193613355
+"S0674",-1.09861228866811,1.4142135623731,"crude","N","Y","OR","surgical intervention","other/mixed",0,"surgery","crude only",0.333333333333333,0.0208485501376167,5.3294406746604
+"S0677",-1.25276296849537,1.23201345076145,"crude","N","Y","OR","surgical debridement","other/mixed",0,"surgery","crude only",0.285714285714286,0.0255400024617989,3.19626645233592
+"S0727",-3.58351893845611,1.31761569173682,"crude","N","crude only","OR","pulmonary resection","pulmonary",0,"surgery","crude only",0.0277777777777778,0.00209952175844841,0.367514618587157
+"S0800",-1.83258146374831,0.844706414540616,"crude","N","Y","OR","surgery with antifungal therapy","pulmonary",0,"surgery","crude only",0.16,0.0305556387402314,0.837815900941828
+"S0867",-0.154150679827258,0.994029797388005,"crude","N","Y","OR","curative surgery","other/mixed",0,"surgery","crude only",0.857142857142857,0.122156889279675,6.01434664785021
+"S1394",-0.650587566141149,0.630590935184,"crude","N","crude only","OR","surgical resection (crude)","pulmonary",0,"surgery","crude only",0.521739130434783,0.151594543509686,1.7956564525652
+"S1584",-0.798507696217772,0.554783602419429,"crude","N","Y","OR","surgery + antifungal","other/mixed",0,"surgery","crude only",0.45,0.151694969054229,1.33491572767722
+"S1654",-1.59750934156883,0.473330134034261,"crude","N","Y","OR","surgical resection","pulmonary",0,"surgery","crude only",0.2024,0.0800393888961827,0.5118199996896
+"S1669",-1.31676829847128,0.605987961413913,"crude","N","Y","OR","surgical intervention","other/mixed",0,"surgery","crude only",0.268,0.0817160616967621,0.878945931909075
+"R005",-2.30258509299405,0.587394156376032,"adj","Y","overlap","OR","combined medical and surgical treatment","pulmonary",0,"surgery","site: pulmonary",0.1,0.0316227766016838,0.316227766016838
+"R012",-1.38629436111989,0.971087369839367,"adj","N","Y","OR","combination medical and surgical intervention","pulmonary",0,"surgery","site: pulmonary",0.25,0.0372677996249965,1.67705098312484
+"R136",-0.755022584278033,0.587394156376032,"adj","N","Y","OR","combined medical-surgical management","pulmonary",0,"surgery","site: pulmonary",0.47,0.148627050027914,1.48627050027914
+"S0727",-2.73799407747528,1.25090498662159,"adj","N","Y","OR","pulmonary resection","pulmonary",0,"surgery","site: pulmonary",0.0647,0.00557330049947487,0.751097128244642
+"S0800",-1.83258146374831,0.844706414540616,"crude","N","Y","OR","surgery with antifungal therapy","pulmonary",1,"surgery","site: pulmonary",0.16,0.0305556387402314,0.837815900941828
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","site: pulmonary",1.876,0.264227734656958,13.3194798970257
+"S1466",-1.07880966137193,0.501951565227479,"adj","N","Y","HR","surgical therapy of lesions","pulmonary",0,"surgery","site: pulmonary",0.34,0.127118605188014,0.909386944806563
+"S1654",-1.59750934156883,0.473330134034261,"crude","N","Y","OR","surgical resection","pulmonary",1,"surgery","site: pulmonary",0.2024,0.0800393888961827,0.5118199996896
+"B06",-2.30258509299405,0.941040677069882,"crude","N","Y","OR","eradicative surgery","ROCM",1,"surgery","site: ROCM",0.1,0.0158113883008419,0.632455532033676
+"B10",-0.718464988544235,0.689086165577095,"crude","N","Y","OR","antifungal + surgery (ROCM)","ROCM",1,"surgery","site: ROCM",0.4875,0.126302699887166,1.88164029915681
+"R008",-0.7080577932957,1.10527222744366,"adj","Y","Y","OR","antifungal + surgery","ROCM",0,"surgery","site: ROCM",0.4926,0.0564504871261544,4.29854147153274
+"R063",-1.17118298150295,0.241678907893925,"crude","N","Y","HR","surgical + medical","ROCM",1,"surgery","site: ROCM",0.31,0.193036953213944,0.497832142499119
+"S0184",-0.847297860387204,1.57359158493889,"crude","N","Y","OR","combined medical+surgical","ROCM",1,"surgery","site: ROCM",0.428571428571429,0.0196134962237157,9.36464704164605
+"S0314",-3.29583686600433,0.942809041582063,"crude","N","Y","OR","surgery + amphotericin B","ROCM",1,"surgery","site: ROCM",0.037037037037037,0.00583580777009062,0.235056082469549
+"S1295",-2.52572864430826,0.47087415573937,"adj","Y","Y","HR","endoscopic debridement","ROCM",0,"surgery","site: ROCM",0.08,0.031788776569561,0.201328918273887
+"S1417",-1.10866262452161,0.28025823690513,"adj","N","Y","HR","surgery","ROCM",0,"surgery","site: ROCM",0.33,0.190525588832577,0.571576766497729
+"B09",-1.30933331998376,0.363274155383352,"adj","Y","Y","OR","surgical treatment (landmark day 1)","other/mixed",0,"surgery","site: other/mixed",0.27,0.132476412994918,0.550286638594274
+"B14",-1.51959720843431,0.351958060990291,"adj","N","Y","HR","surgical treatment","other/mixed",0,"surgery","site: other/mixed",0.2188,0.109762646019428,0.436154208523058
+"B17",-0.341245515373871,0.362345338664704,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","site: other/mixed",0.710884353741497,0.349433370036076,1.44621724119334
+"B22",-3.09581573211097,0.428214326807615,"crude","N","Y","OR","surgery (endoscopic or open) + antifungal","other/mixed",1,"surgery","site: other/mixed",0.0452380952380952,0.0195434358192373,0.104714712382177
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","site: other/mixed",0.1,0.0591607978309962,0.169030850945703
+"R048",-1.23787435600162,0.515547279336282,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","site: other/mixed",0.29,0.105573591075278,0.796600732658919
+"R064",-0.762140052046897,0.88730016753159,"crude","N","Y","OR","surgical treatment","other/mixed",1,"surgery","site: other/mixed",0.466666666666667,0.0819825892559836,2.65639057944102
+"R070",1.06503599313451,0.342876134434819,"crude","time-dependent","crude only","OR","any debridement (aggressive or limited)","other/mixed",1,"surgery","site: other/mixed",2.90094339622642,1.48141656665581,5.68069291077728
+"R072",-0.342490308946776,0.1959307369217,"adj","N","Y","OR","surgical intervention","other/mixed",0,"surgery","site: other/mixed",0.71,0.483591588783622,1.04240853582247
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","site: other/mixed",0.12,0.0212132034355964,0.678822509939086
+"R093",-1.69644928942373,0.76508400542263,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","site: other/mixed",0.183333333333333,0.0409250088264125,0.821285372317841
+"S0142",-1.6094379124341,1.26491106406735,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","site: other/mixed",0.2,0.0167616188582324,2.38640434067346
+"S0221",0.677398823591806,0.793075188092689,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","site: other/mixed",1.96875,0.416017253396598,9.31686493974554
+"S0335",-0.776528789498996,0.427830755333652,"crude","N","Y","HR","treatment with surgery","other/mixed",1,"surgery","site: other/mixed",0.46,0.198875342536874,1.06398308257227
+"S0555",-0.786673238570769,0.423921435826854,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","site: other/mixed",0.455357142857143,0.198382309726569,1.04520472534477
+"S0635",-0.965080896043587,0.729209182433979,"crude","N","Y","OR","surgery + amphotericin B","other/mixed",1,"surgery","site: other/mixed",0.380952380952381,0.0912337035579867,1.59069193613355
+"S0674",-1.09861228866811,1.4142135623731,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","site: other/mixed",0.333333333333333,0.0208485501376167,5.3294406746604
+"S0677",-1.25276296849537,1.23201345076145,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","site: other/mixed",0.285714285714286,0.0255400024617989,3.19626645233592
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","site: other/mixed",0.52,0.375174845083678,0.720730623450223
+"S0867",-0.154150679827258,0.994029797388005,"crude","N","Y","OR","curative surgery","other/mixed",1,"surgery","site: other/mixed",0.857142857142857,0.122156889279675,6.01434664785021
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","site: other/mixed",0.77,0.409447904142757,1.44804746587073
+"S1037",-1.77844845516838,0.932018446499144,"adj","N","Y","OR","surgical debridement","other/mixed",0,"surgery","site: other/mixed",0.1689,0.0271818825506991,1.04949353477603
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","site: other/mixed",0.2,0.144016459964619,0.277746029931766
+"S1314",-2.20727491318972,1.14217775879546,"adj","N","Y","HR","resection of infected lesions","other/mixed",0,"surgery","site: other/mixed",0.11,0.0117260393995586,1.03189146716115
+"S1584",-0.798507696217772,0.554783602419429,"crude","N","Y","OR","surgery + antifungal","other/mixed",1,"surgery","site: other/mixed",0.45,0.151694969054229,1.33491572767722
+"S1669",-1.31676829847128,0.605987961413913,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","site: other/mixed",0.268,0.0817160616967621,0.878945931909075
+"B06",-2.30258509299405,0.941040677069882,"crude","N","Y","OR","eradicative surgery","ROCM",1,"surgery","all, without uncertain-overlap studies",0.1,0.0158113883008419,0.632455532033676
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","all, without uncertain-overlap studies",0.1,0.0591607978309962,0.169030850945703
+"R012",-1.38629436111989,0.971087369839367,"adj","N","Y","OR","combination medical and surgical intervention","pulmonary",0,"surgery","all, without uncertain-overlap studies",0.25,0.0372677996249965,1.67705098312484
+"R048",-1.23787435600162,0.515547279336282,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.29,0.105573591075278,0.796600732658919
+"R063",-1.17118298150295,0.241678907893925,"crude","N","Y","HR","surgical + medical","ROCM",1,"surgery","all, without uncertain-overlap studies",0.31,0.193036953213944,0.497832142499119
+"R064",-0.762140052046897,0.88730016753159,"crude","N","Y","OR","surgical treatment","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.466666666666667,0.0819825892559836,2.65639057944102
+"R070",1.06503599313451,0.342876134434819,"crude","time-dependent","crude only","OR","any debridement (aggressive or limited)","other/mixed",1,"surgery","all, without uncertain-overlap studies",2.90094339622642,1.48141656665581,5.68069291077728
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","all, without uncertain-overlap studies",0.12,0.0212132034355964,0.678822509939086
+"R093",-1.69644928942373,0.76508400542263,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.183333333333333,0.0409250088264125,0.821285372317841
+"S0142",-1.6094379124341,1.26491106406735,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.2,0.0167616188582324,2.38640434067346
+"S0184",-0.847297860387204,1.57359158493889,"crude","N","Y","OR","combined medical+surgical","ROCM",1,"surgery","all, without uncertain-overlap studies",0.428571428571429,0.0196134962237157,9.36464704164605
+"S0221",0.677398823591806,0.793075188092689,"crude","N","Y","OR","surgery","other/mixed",1,"surgery","all, without uncertain-overlap studies",1.96875,0.416017253396598,9.31686493974554
+"S0314",-3.29583686600433,0.942809041582063,"crude","N","Y","OR","surgery + amphotericin B","ROCM",1,"surgery","all, without uncertain-overlap studies",0.037037037037037,0.00583580777009062,0.235056082469549
+"S0335",-0.776528789498996,0.427830755333652,"crude","N","Y","HR","treatment with surgery","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.46,0.198875342536874,1.06398308257227
+"S0555",-0.786673238570769,0.423921435826854,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.455357142857143,0.198382309726569,1.04520472534477
+"S0635",-0.965080896043587,0.729209182433979,"crude","N","Y","OR","surgery + amphotericin B","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.380952380952381,0.0912337035579867,1.59069193613355
+"S0674",-1.09861228866811,1.4142135623731,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.333333333333333,0.0208485501376167,5.3294406746604
+"S0677",-1.25276296849537,1.23201345076145,"crude","N","Y","OR","surgical debridement","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.285714285714286,0.0255400024617989,3.19626645233592
+"S0727",-2.73799407747528,1.25090498662159,"adj","N","Y","OR","pulmonary resection","pulmonary",0,"surgery","all, without uncertain-overlap studies",0.0647,0.00557330049947487,0.751097128244642
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","all, without uncertain-overlap studies",0.52,0.375174845083678,0.720730623450223
+"S0800",-1.83258146374831,0.844706414540616,"crude","N","Y","OR","surgery with antifungal therapy","pulmonary",1,"surgery","all, without uncertain-overlap studies",0.16,0.0305556387402314,0.837815900941828
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","all, without uncertain-overlap studies",0.77,0.409447904142757,1.44804746587073
+"S1037",-1.77844845516838,0.932018446499144,"adj","N","Y","OR","surgical debridement","other/mixed",0,"surgery","all, without uncertain-overlap studies",0.1689,0.0271818825506991,1.04949353477603
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","all, without uncertain-overlap studies",0.2,0.144016459964619,0.277746029931766
+"S1314",-2.20727491318972,1.14217775879546,"adj","N","Y","HR","resection of infected lesions","other/mixed",0,"surgery","all, without uncertain-overlap studies",0.11,0.0117260393995586,1.03189146716115
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","all, without uncertain-overlap studies",1.876,0.264227734656958,13.3194798970257
+"S1417",-1.10866262452161,0.28025823690513,"adj","N","Y","HR","surgery","ROCM",0,"surgery","all, without uncertain-overlap studies",0.33,0.190525588832577,0.571576766497729
+"S1584",-0.798507696217772,0.554783602419429,"crude","N","Y","OR","surgery + antifungal","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.45,0.151694969054229,1.33491572767722
+"S1654",-1.59750934156883,0.473330134034261,"crude","N","Y","OR","surgical resection","pulmonary",1,"surgery","all, without uncertain-overlap studies",0.2024,0.0800393888961827,0.5118199996896
+"S1669",-1.31676829847128,0.605987961413913,"crude","N","Y","OR","surgical intervention","other/mixed",1,"surgery","all, without uncertain-overlap studies",0.268,0.0817160616967621,0.878945931909075
+"R002",-2.30258509299405,0.267811766453744,"adj","Y","Y","HR","any surgical treatment","other/mixed",0,"surgery","severity-adjusted, without uncertain-overlap",0.1,0.0591607978309962,0.169030850945703
+"R081",-2.12026353620009,0.884116301734624,"adj","Y","Y","HR","complete surgical removal","other/mixed",0,"surgery","severity-adjusted, without uncertain-overlap",0.12,0.0212132034355964,0.678822509939086
+"S0770",-0.653926467406664,0.166549306485205,"adj","Y","Y","HR","combined surgical and medical management","other/mixed",0,"surgery","severity-adjusted, without uncertain-overlap",0.52,0.375174845083678,0.720730623450223
+"S0904",-0.261364764134408,0.32223512135619,"adj","Y","Y","OR","combined medical-surgical therapy","mixed",0,"surgery","severity-adjusted, without uncertain-overlap",0.77,0.409447904142757,1.44804746587073
+"S1195",-1.6094379124341,0.167545800099253,"adj","Y","Y","OR","combined medical and surgical treatment","mixed",0,"surgery","severity-adjusted, without uncertain-overlap",0.2,0.144016459964619,0.277746029931766
+"S1394",0.629141850584033,1.00004375867144,"adj","Y","Y","OR","surgical resection","pulmonary",0,"surgery","severity-adjusted, without uncertain-overlap",1.876,0.264227734656958,13.3194798970257
+"B09",0.0295588022415444,0.2673932232248,"crude","N","Y","OR","bitherapy (L-AmB + isavuconazole or posaconazole)","other/mixed",1,"combination_af","all (adjusted if available)",1.03,0.609856304914263,1.73959011565708
+"R002",-1.6094379124341,0.35364652069385,"adj","Y","Y","HR","combination antifungal therapy","other/mixed",0,"combination_af","all (adjusted if available)",0.2,0.1,0.4
+"R067",-0.693147180559945,0.778863056318196,"crude","N","Y","OR","combined antifungal therapy","other/mixed",1,"combination_af","all (adjusted if available)",0.5,0.108639657157486,2.30118546524493
+"S0555",-0.22314355131421,0.555212706037537,"adj","Y","Y","OR","initial combination","other/mixed",0,"combination_af","all (adjusted if available)",0.8,0.269453227883443,2.37518030504665
+"S0867",1.10525683138678,0.479158144275284,"adj","Y","Y","HR","dual antifungal therapy","other/mixed",0,"combination_af","all (adjusted if available)",3.02,1.18069927466822,7.72457491562601
+"S0904",-0.994252273343867,0.707293041387699,"adj","Y","Y","OR","concurrent antifungals","mixed",0,"combination_af","all (adjusted if available)",0.37,0.0925,1.48
+"S1195",-0.63487827243597,0.186961099288127,"adj","Y","Y","OR","primary combination medical therapy","mixed",0,"combination_af","all (adjusted if available)",0.53,0.367393415942532,0.764575487231755
+"S1434",-1.08470938349912,0.374428713412827,"adj","Y","Y","HR","combination therapy","other/mixed",0,"combination_af","all (adjusted if available)",0.338,0.162254423256463,0.704104071291934
+"R002",-1.6094379124341,0.35364652069385,"adj","Y","Y","HR","combination antifungal therapy","other/mixed",0,"combination_af","adjusted estimates only",0.2,0.1,0.4
+"S0555",-0.22314355131421,0.555212706037537,"adj","Y","Y","OR","initial combination","other/mixed",0,"combination_af","adjusted estimates only",0.8,0.269453227883443,2.37518030504665
+"S0867",1.10525683138678,0.479158144275284,"adj","Y","Y","HR","dual antifungal therapy","other/mixed",0,"combination_af","adjusted estimates only",3.02,1.18069927466822,7.72457491562601
+"S0904",-0.994252273343867,0.707293041387699,"adj","Y","Y","OR","concurrent antifungals","mixed",0,"combination_af","adjusted estimates only",0.37,0.0925,1.48
+"S1195",-0.63487827243597,0.186961099288127,"adj","Y","Y","OR","primary combination medical therapy","mixed",0,"combination_af","adjusted estimates only",0.53,0.367393415942532,0.764575487231755
+"S1434",-1.08470938349912,0.374428713412827,"adj","Y","Y","HR","combination therapy","other/mixed",0,"combination_af","adjusted estimates only",0.338,0.162254423256463,0.704104071291934
+"R002",-1.6094379124341,0.35364652069385,"adj","Y","Y","HR","combination antifungal therapy","other/mixed",0,"combination_af","severity-adjusted only",0.2,0.1,0.4
+"S0555",-0.22314355131421,0.555212706037537,"adj","Y","Y","OR","initial combination","other/mixed",0,"combination_af","severity-adjusted only",0.8,0.269453227883443,2.37518030504665
+"S0867",1.10525683138678,0.479158144275284,"adj","Y","Y","HR","dual antifungal therapy","other/mixed",0,"combination_af","severity-adjusted only",3.02,1.18069927466822,7.72457491562601
+"S0904",-0.994252273343867,0.707293041387699,"adj","Y","Y","OR","concurrent antifungals","mixed",0,"combination_af","severity-adjusted only",0.37,0.0925,1.48
+"S1195",-0.63487827243597,0.186961099288127,"adj","Y","Y","OR","primary combination medical therapy","mixed",0,"combination_af","severity-adjusted only",0.53,0.367393415942532,0.764575487231755
+"S1434",-1.08470938349912,0.374428713412827,"adj","Y","Y","HR","combination therapy","other/mixed",0,"combination_af","severity-adjusted only",0.338,0.162254423256463,0.704104071291934
+"B09",0.0295588022415444,0.2673932232248,"crude","N","Y","OR","bitherapy (L-AmB + isavuconazole or posaconazole)","other/mixed",0,"combination_af","crude only",1.03,0.609856304914263,1.73959011565708
+"R067",-0.693147180559945,0.778863056318196,"crude","N","Y","OR","combined antifungal therapy","other/mixed",0,"combination_af","crude only",0.5,0.108639657157486,2.30118546524493
+"R002",-1.6094379124341,0.35364652069385,"adj","Y","Y","HR","combination antifungal therapy","other/mixed",0,"combination_af","all, without uncertain-overlap studies",0.2,0.1,0.4
+"R067",-0.693147180559945,0.778863056318196,"crude","N","Y","OR","combined antifungal therapy","other/mixed",1,"combination_af","all, without uncertain-overlap studies",0.5,0.108639657157486,2.30118546524493
+"S0555",-0.22314355131421,0.555212706037537,"adj","Y","Y","OR","initial combination","other/mixed",0,"combination_af","all, without uncertain-overlap studies",0.8,0.269453227883443,2.37518030504665
+"S0904",-0.994252273343867,0.707293041387699,"adj","Y","Y","OR","concurrent antifungals","mixed",0,"combination_af","all, without uncertain-overlap studies",0.37,0.0925,1.48
+"S1195",-0.63487827243597,0.186961099288127,"adj","Y","Y","OR","primary combination medical therapy","mixed",0,"combination_af","all, without uncertain-overlap studies",0.53,0.367393415942532,0.764575487231755
+"S1434",-1.08470938349912,0.374428713412827,"adj","Y","Y","HR","combination therapy","other/mixed",0,"combination_af","all, without uncertain-overlap studies",0.338,0.162254423256463,0.704104071291934
+"B10",0.163818085229395,0.112712436805877,"adj","Y","Y","OR","delay in starting therapy (per day)","ROCM",0,"af_timing","per-day estimates",1.178,0.944501228918508,1.46922413387323
+"R070",0,0.0177754899586709,"crude","N","Y","HR","symptom to antifungal start (per day)","other/mixed",1,"af_timing","per-day estimates",1,0.965759963806901,1.03545398181359
+"R078",-0.116533816255952,0.0601332483472117,"crude","N","Y","HR","diagnosis to treatment (per day)","other/mixed",1,"af_timing","per-day estimates",0.89,0.791049303141087,1.00132823182416
+"S1295",0.00199800266267306,0.0153107167669013,"crude","N","Y","HR","medical interval, symptom to treatment (per day)","ROCM",1,"af_timing","per-day estimates",1.002,0.97237766844837,1.03252474072353
+"R064",2.70805020110221,1.02198064778373,"crude","N","Y","OR","diagnostic procedure delayed >=16 days","other/mixed",1,"af_timing","categorical delay (adjusted if available)",15,2.0237821888829,111.177972232376
+"R078",-1.80726365576402,0.840291463475468,"crude","N","Y","OR","delayed therapy >=6 days","other/mixed",1,"af_timing","categorical delay (adjusted if available)",0.164102564102564,0.0316114802860314,0.851894669321636
+"S0273",0.538996500732687,1.21987509118567,"crude","N","Y","OR","treatment delayed >1 day","other/mixed",1,"af_timing","categorical delay (adjusted if available)",1.71428571428571,0.156929490753606,18.7267255892536
+"S0335",0.307484699747961,0.473102135323236,"crude","N","Y","HR","diagnosis >1 week after first symptoms","other/mixed",1,"af_timing","categorical delay (adjusted if available)",1.36,0.538054466290962,3.43757020130337
+"S0555",1.29198368164865,0.569793934057932,"adj","Y","Y","OR","treatment delay >=6 days","other/mixed",0,"af_timing","categorical delay (adjusted if available)",3.64,1.19146968068852,11.1203836864262
+"CAN-01247",-0.82098055206983,0.580010034381918,"adj","Y","Y","OR","surgery (multivariable)","other/mixed",0,"surgery","all (adjusted if available)",0.44,0.141168619593923,1.37140959908015
+"CAN-01247",-0.82098055206983,0.580010034381918,"adj","Y","Y","OR","surgery (multivariable)","other/mixed",0,"surgery","adjusted estimates only",0.44,0.141168619593923,1.37140959908015
+"CAN-01247",-0.82098055206983,0.580010034381918,"adj","Y","Y","OR","surgery (multivariable)","other/mixed",0,"surgery","severity-adjusted only",0.44,0.141168619593923,1.37140959908015
+"CAN-01247",-0.82098055206983,0.580010034381918,"adj","Y","Y","OR","surgery (multivariable)","other/mixed",0,"surgery","site: other/mixed",0.44,0.141168619593923,1.37140959908015
+"CAN-01247",-0.713349887877465,0.506342356533344,"crude","N","Y","OR","surgery (univariable)","other/mixed",1,"surgery","crude only",0.49,0.181630494313613,1.32191458767617
+"CAN-00349",-1.01160091167848,1.12671226117431,"crude","N","Y","OR","surgical treatment","pulmonary",1,"surgery","all (adjusted if available)",0.363636363636364,0.0399567786194546,3.30936100274849
+"CAN-00349",-1.01160091167848,1.12671226117431,"crude","N","Y","OR","surgical treatment","pulmonary",1,"surgery","crude only",0.363636363636364,0.0399567786194546,3.30936100274849
+"CAN-00349",-1.01160091167848,1.12671226117431,"crude","N","Y","OR","surgical treatment","pulmonary",1,"surgery","site: pulmonary",0.363636363636364,0.0399567786194546,3.30936100274849
+"CAN-03920",-2.7408400239252,1.12522399203806,"crude","N","Y","OR","surgical debridement","ROCM",1,"surgery","all (adjusted if available)",0.0645161290322581,0.00710981504888913,0.585434484116055
+"CAN-03920",-2.7408400239252,1.12522399203806,"crude","N","Y","OR","surgical debridement","ROCM",1,"surgery","crude only",0.0645161290322581,0.00710981504888913,0.585434484116055
+"CAN-03920",-2.7408400239252,1.12522399203806,"crude","N","Y","OR","surgical debridement","ROCM",1,"surgery","site: ROCM",0.0645161290322581,0.00710981504888913,0.585434484116055
+"CAN-03920",-2.7408400239252,1.12522399203806,"crude","N","Y","OR","surgical debridement","ROCM",1,"surgery","all, without uncertain-overlap studies",0.0645161290322581,0.00710981504888913,0.585434484116055
+"CAN-01247",0.765467842139571,0.645498673834323,"adj","Y","Y","OR","up-front combination (multivariable)","other/mixed",0,"combination_af","all (adjusted if available)",2.15,0.606706846926115,7.61900087895815
+"CAN-01247",0.765467842139571,0.645498673834323,"adj","Y","Y","OR","up-front combination (multivariable)","other/mixed",0,"combination_af","adjusted estimates only",2.15,0.606706846926115,7.61900087895815
+"CAN-01247",0.765467842139571,0.645498673834323,"adj","Y","Y","OR","up-front combination (multivariable)","other/mixed",0,"combination_af","severity-adjusted only",2.15,0.606706846926115,7.61900087895815
+"CAN-01247",0.439366659783846,0.568657759561565,"crude","N","Y","OR","up-front combination (Table 1 counts)","other/mixed",1,"combination_af","crude only",1.55172413793103,0.509053301949337,4.73005045054683
+"CAN-00349",-0.562118918153541,0.797474082513471,"crude","N","Y","OR","combination antifungal","pulmonary",1,"combination_af","all (adjusted if available)",0.57,0.119412890898183,2.72081177799326
+"CAN-00349",-0.562118918153541,0.797474082513471,"crude","N","Y","OR","combination antifungal","pulmonary",1,"combination_af","crude only",0.57,0.119412890898183,2.72081177799326

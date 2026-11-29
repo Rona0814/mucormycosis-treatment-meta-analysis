@@ -1,35 +1,31 @@
 # Mucormycosis treatment and mortality meta-analysis
 
-This repository contains aggregate data and analysis code for a systematic review of surgery, combination antifungal therapy, and antifungal treatment timing in mucormycosis. The catalogue contains 261 reports. Of these, 46 contributed to the primary quantitative treatment analyses. The full-text re-extraction contains 1,579 rows across 211 reports. Multiple rows may come from the same study and represent different comparisons, models, or follow-up times. [Study catalogue](studies.csv)
+This release accompanies the November 29, 2026 CID manuscript analysis. The systematic review includes 270 reports, comprising 261 reports from the earlier search and nine added after the screening audit. The primary treatment analyses draw on 49 reports. Four additional reports contribute only to primary zero-cell sensitivity analyses. [Table 1 study catalogue](studies.csv) · [PRISMA counts](main/data/prisma_counts.csv) · [Screening-audit sources](dictionary/screening_audit_sources.csv)
 
-This package reproduces the November 27, 2026 analysis snapshot. The analysis notes describe data provenance and considerations for interpreting the estimates. [Analysis notes](ANALYSIS_NOTES.md)
+## Analysis and data provenance
 
-## Repository contents
+The primary analyses cover surgery, combination antifungal therapy, and antifungal treatment timing. They use restricted maximum likelihood (REML) in R metafor, Hartung–Knapp confidence intervals and tests, Cochran's Q to calculate I², and `predict()` for 95% prediction intervals. The result tables retain the historical `OR` column name for pooled ratio estimates that can include odds ratios and hazard ratios. [Primary methods and data](main/README.md) · [Primary reference results](main/reference/)
 
-| Location | Contents |
-| --- | --- |
-| [`studies.csv`](studies.csv) | Included-report catalogue with bibliographic metadata, extracted study characteristics, and links between analysis datasets through `Rec_ID` |
-| [`dictionary/`](dictionary/) | Definitions of data fields, effect directions, comparison codes, and units |
-| [`ANALYSIS_NOTES.md`](ANALYSIS_NOTES.md) | Data provenance and analytical limitations |
-| [`main/`](main/) | Primary treatment-analysis inputs, Python code, and archived reference tables |
-| [`exploratory/`](exploratory/) | Full-text re-extraction input, R code, exploratory reference tables, and the R cross-check of the primary analysis |
-| [`verify.py`](verify.py) | Package integrity and reproduction checks |
+For Lu 2024 (CAN-01247), the main combination-therapy analysis uses the up-front adjusted OR of 2.15. The univariable estimates in Table 2 conflict with the group counts in Table 1. The contrasts on the third row of Table 2 (1.29 = 1.55/1.20 and 1.49 = 2.15/1.44, rounded) support exchanging the Upfront and Salvage row labels. The sensitivity analysis uses the published label's estimate of 1.44.
 
-The files contain summary-level data taken from published reports. The release copy retains source locators where they were recorded. See the individual analysis guides for column handling and input provenance. [Primary analysis guide](main/README.md) · [Exploratory analysis guide](exploratory/README.md)
+Kajal 2022 (CAN-00087) was excluded. All 30 patients received liposomal amphotericin B monotherapy, 29 underwent surgery, and the mortality model did not converge. [Screening disposition](main/data/prisma_counts.csv)
 
-## Reproduce the analyses
+**Exploratory comparisons added after the PROSPERO amendment** are reported separately. The S1 update loads T45 baseline data and incorporates six screening-audit observations in the analysis script. Four comparisons have revised results. The other eight retain their T45 estimates. [Exploratory methods and source counts](exploratory/README.md) · [S1 reference results](exploratory/reference_results/S1_update_results.csv)
 
-The primary workflow uses Python. The exploratory workflow and a separate software cross-check use R. Validation used Python 3.9 and R 4.5.3. Run the following from the repository root. The commands write regenerated results under `reproduced/`.
+AI-assisted extraction was used. The project lead confirmed second-reviewer verification of the reports added in the screening audit. [Verification scope](REVIEW_STATUS.md) · [Analysis notes](ANALYSIS_NOTES.md)
+
+## Reproduce this release
+
+Validation used Python 3.9.6, R 4.5.3, and metafor 5.0.1. Use Python 3.9–3.11 with the pinned dependencies. Run from the repository root in a Python environment with the dependencies installed. The R setup command preserves an existing metafor 5.0.1 installation and checks for jsonlite, used to generate Figure 3.
 
 ```sh
 python3 -m pip install -r requirements.txt
-Rscript -e 'install.packages(c("metafor", "dplyr", "tidyr", "ggplot2", "writexl", "svglite"))'
-
-python3 verify.py
-python3 main/run.py --output-dir reproduced/main
-Rscript exploratory/code/check_primary_in_r.R reproduced/exploratory
-Rscript exploratory/code/run_exploratory.R reproduced/exploratory
-python3 verify.py --main reproduced/main --exploratory reproduced/exploratory
+Rscript -e 'if (!requireNamespace("metafor", quietly=TRUE) || as.character(packageVersion("metafor")) != "5.0.1") { if (!requireNamespace("remotes", quietly=TRUE)) install.packages("remotes", repos="https://cloud.r-project.org"); remotes::install_version("metafor", version="5.0.1", repos="https://cloud.r-project.org", upgrade="never") }; if (!requireNamespace("jsonlite", quietly=TRUE)) install.packages("jsonlite", repos="https://cloud.r-project.org")'
+python3 verify.py --output-dir reproduced
 ```
 
-The R comparison refits the same study-level inputs used for the primary Python analyses. Reference results preserve numerical differences between the two implementations. Generated figure appearance can vary with available fonts and software versions. [Primary reference tables](main/reference/) · [R comparison table](exploratory/reference_results/primary_r_vs_python.csv)
+The verifier checks the file hashes and study catalogue, runs the formal primary analysis, the historical ML cross-check, and the S1 update, and compares their CSV outputs against the reference tables. It also generates Figures 1–3 and S1 in PNG, PDF, and TIFF. Use an empty output directory. Figure rendering can vary with the available fonts. [Primary commands](main/README.md) · [Exploratory commands](exploratory/README.md) · [Data dictionary](dictionary/README.md)
+
+## Historical analysis
+
+The v1 T43 Python workflow is preserved in [the archive](archive/t43_python/). Its fitted between-study variance corresponds to the maximum likelihood (ML) implementation. The `check` mode of the new R entry point compares the archived T43 inputs and shared results using the documented tolerance. The archived prediction intervals, numerical precision, and table structure differ in the cases listed in the reproduction note. The first public release remains available at its fixed commit. [Reproducing v1](main/REPRODUCING_v1.md) · [Version history](CHANGELOG.md) · [v1 public snapshot](https://github.com/Rona0814/mucormycosis-treatment-meta-analysis/tree/8f38de713c541572da5719847388aa19c60c57f1)

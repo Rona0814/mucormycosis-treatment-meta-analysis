@@ -1,11 +1,11 @@
 # Data dictionary
 
-[fields.csv](fields.csv) documents the exact header, type or unit, and definition of each column in the packaged data and reference tables. Table paths are relative to the repository root. The blank `column` entry for `main/reference/T43_study_characteristics.csv` represents its unnamed index header. [constructs.csv](constructs.csv) defines the T43 primary treatment constructs and the T45 comparison and prognostic-factor codes. Code definitions give the intended contrast. Use the study's `Exposure`, `Reference`, `Outcome` and `Timepoint` fields for the actual contrast.
+[fields.csv](fields.csv) documents the exact header, type or unit, and definition of each column in the packaged data and reference tables. Table paths are relative to the repository root. The blank `column` entry for `archive/t43_python/reference/T43_study_characteristics.csv` represents its unnamed index header. [constructs.csv](constructs.csv) defines the T43 primary treatment constructs and the T45 comparison and prognostic-factor codes. Code definitions give the intended contrast. Use the study's `Exposure`, `Reference`, `Outcome` and `Timepoint` fields for the actual contrast.
 
 ## Record identifiers and missing values
 
-- `Rec_ID` identifies a published report. Some reports describe nested populations or share patients. The analysis-specific overlap rules operate on report identifiers. [Study catalogue](../studies.csv) · [Analysis notes](../ANALYSIS_NOTES.md)
-- The historical T42 and T43 extraction tables also retain `S0648`, which was excluded from the final review as a literature-pooled case series. The final catalogue covers included reports.
+- `Rec_ID` identifies a published report. Some reports describe nested populations or share patients. The analysis-specific overlap rules operate on report identifiers. [CID Table 1](../studies.csv) · [Historical catalogue](../archive/t43_python/studies.csv) · [Analysis notes](../ANALYSIS_NOTES.md)
+- The historical T42 and T43 extraction tables also retain `S0648`, which was excluded from the final review as a literature-pooled case series. The historical catalogue covers the 261 pre-audit reports. The root Table 1 covers the 49 reports contributing to the CID primary analyses.
 - `Rec_ID` plus `Row_No` identifies an exploratory input row. One report can contribute distinct estimates for a contrast, effect type, time point or population. Reference results can repeat a report across layers and measures.
 - `N_mucor_roster`, `N_total_extracted` and `N_analysed` correspond to different levels of recording. Their denominators can differ. Counts from outcome-based sampling, such as the B17 cases and sampled survivors, do not estimate a source population's mortality risk.
 - Empty fields and legacy `NA`, `NR`, or `NaN` denote unavailable, inapplicable, unreported or uncomputed information as applicable. A numeric zero records an observed count or a rounded display value as appropriate to the column.
@@ -58,3 +58,16 @@ Flags record checks or transformations. For example, a row can have a direction 
 | `ft_excl`, `ft_incl` | Total full-text exclusions and inclusions before overlap exclusion. The rows prefixed `FT exclusion:` list the individual reasons. |
 | `overlap`, `review` | Overlapping reports removed after full-text inclusion, and reports in the review after this step. |
 | `pooled`, `zerocell` | Reports in the main pooled treatment analyses and reports entering only the zero-cell sensitivity analysis, respectively. |
+
+| Key | Screening-audit definition |
+| --- | --- |
+| `db_retained` | Number of reports retained before the screening audit. |
+| `audit_identified`, `audit_identified_missed_before_fulltext`, `audit_identified_at_retrieval` | All audit records identified, with the stages where they had previously been missed. |
+| `audit_removed_duplicate_or_included`, `audit_excluded_ta` | Audit records removed for duplication or prior inclusion, and records excluded by title or abstract, respectively. |
+| `audit_sought`, `audit_notret`, `audit_assessed` | Audit reports sought, not retrieved, and assessed in full text, respectively. |
+| `audit_ft_excl`, `audit_excl: …`, `audit_included` | Number excluded at full text, counts by reason, and number included, respectively. |
+| `review`, `pooled`, `zerocell` | CID release totals of 270 in the review, 49 in the primary quantitative Table 1, and 4 additional reports used only in primary zero-cell sensitivity analyses. |
+
+## Screening-audit provenance
+
+[Screening-audit source list](screening_audit_sources.csv) records the nine audit reports from Supplementary Table S8 with bibliographic identifiers and their role in this release. Match the three audit reports in the primary Table 1 through `Rec_ID` and `Source`. The scripts retain the numerical inputs for these new reports and the screening-audit zero-cell estimates. Exploratory S1 observations are described alongside their analysis. [Primary code](../main/main.R) · [S1 source counts](../exploratory/README.md)

@@ -1,0 +1,12 @@
+"Code","Analysis","k","est","lo","hi","I2","pi_lo","pi_hi"
+"SURG_EXENT","all, T45 (recomputed)",22,2.117,1.309,3.424,41.992,0.543,8.248
+"SURG_EXENT","all, with screening-audit studies",23,2.248,1.399,3.61,44.6,0.543,9.311
+"SURG_EXENT","all + zero-cell (+0.5), with audit studies",25,2.271,1.45,3.557,41.608,0.574,8.983
+"SURG_EXENT","site: ROCM, with audit studies",9,2.135,0.903,5.046,44.639,0.388,11.744
+"SURG_EXENT","all, without CAN-00519",22,2.117,1.309,3.424,41.992,0.543,8.248
+"ADJ_TRAMB","all, T45 (recomputed)",6,0.861,0.29,2.557,68.316,0.09,8.257
+"ADJ_TRAMB","all, with screening-audit studies",7,1.015,0.41,2.512,63.549,0.153,6.753
+"SURG_ENDO","all, T45 (recomputed)",3,1.64,0.022,121.953,67.094,0.002,1658.713
+"SURG_ENDO","all, with screening-audit studies",4,1.446,0.156,13.381,41.477,0.046,45.436
+"AF_STEPDOWN","all, T45 (recomputed)",4,0.189,0.033,1.084,75.214,0.006,5.663
+"AF_STEPDOWN","all, with screening-audit studies",5,0.203,0.056,0.738,67.378,0.014,2.943

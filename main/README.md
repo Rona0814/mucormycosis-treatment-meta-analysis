@@ -1,11 +1,23 @@
-# T43 main treatment analyses
+# CID primary treatment analysis
 
-From the package root, run `python3 main/run.py`. Regenerated CSV and PNG files are written to `main/reproduced/`. Use `--output-dir` to select another directory. The archived inputs and results stay separate from the regenerated files.
+The primary results use R metafor REML with Hartung–Knapp intervals and tests. I² uses Cochran's Q and 95% prediction intervals use `predict()`. The DerSimonian–Laird columns show comparison estimates. The inputs contain aggregate estimates from published reports. Some pooled estimates include hazard ratios and odds ratios. [Data dictionary](../dictionary/README.md)
 
-The scripts were tested with Python 3.9, NumPy 1.26.4, pandas 2.3.3, SciPy 1.10.1, and matplotlib 3.9.4. `data/` contains the earlier T42 analysis inputs and fields required to regenerate the T43 tables. `reference/` contains the archived T43 analysis tables for comparison. The T43 combined extraction table is regenerated from the T42 inputs. `code/T37_treatment_meta.py` is the historical template used by `T43_analysis.py`.
+| File | Role |
+| --- | --- |
+| `data/T43_treatment_per_study.csv` | Historical study-level estimates used as the baseline for both analysis modes |
+| `data/T43_reextraction_combined.csv` | Baseline extraction and available source locators |
+| `data/table1_updated.csv` | Table 1 for 49 studies, identical to the root study catalogue |
+| `data/prisma_counts.csv` | PRISMA counts for the prior search and screening audit |
+| `main.R` | Primary results and sensitivities. Added study rows and the zero-cell sensitivity inputs are recorded in the script |
+| `reference/` | Six formal v3 result tables from Supplementary Table S3 |
+| `prisma.py`, `forest.py` | Figure 1 PRISMA flow, Figure 2 pooled estimates, and Figure 3 study-level surgery estimates |
 
-The data include published study-level summary statistics and available table, page, or section locators. Coding and numeric analysis rules follow the archived T43 run.
+Install the dependencies in the [release README](../README.md). From the repository root, run the following commands.
 
-The flow diagram is rendered from recorded aggregate counts. The 4,035-record branch represents the deduplicated four-database search, including a PubMed export. ROBINS-I and GRADE tables are rule-based assessments. [Analysis notes](../ANALYSIS_NOTES.md)
+```sh
+Rscript main/main.R final
+python3 main/prisma.py
+python3 main/forest.py
+```
 
-An isolated run matched all 14 archived CSV tables. The study-level estimates table had differences in printed floating-point digits only (219 rows; numerical comparison used relative and absolute tolerances of 10⁻¹²). The other 13 CSV files were byte-for-byte identical. The run also generated three PNG figures.
+The default output directory is `main/output/`. Set `MUCOR_MAIN_OUTPUT` to choose a different directory. `final` writes CSVs under `out_final/` and the figure scripts write outputs under `fig/`. For the historical ML cross-check and archived Python commands, see [Reproducing v1](REPRODUCING_v1.md).

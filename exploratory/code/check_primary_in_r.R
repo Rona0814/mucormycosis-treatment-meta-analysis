@@ -9,7 +9,7 @@ args <- commandArgs(trailingOnly = TRUE)
 if (length(args) > 1L) stop("Supply at most one argument, the output directory.")
 output_dir <- if (length(args)) args[[1L]] else file.path(analysis_dir, "outputs")
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
-primary_ref <- file.path(dirname(analysis_dir), "main", "reference")
+primary_ref <- file.path(dirname(analysis_dir), "archive", "t43_python", "reference")
 P <- read.csv(file.path(primary_ref, "T43_treatment_per_study.csv"), fileEncoding = "UTF-8-BOM")
 S <- read.csv(file.path(primary_ref, "T43_treatment_summary.csv"), fileEncoding = "UTF-8-BOM")
 out <- P %>% group_by(Construct, Layer) %>% group_modify(function(d, k) {
